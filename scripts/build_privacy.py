@@ -3,10 +3,13 @@
 import argparse
 import html
 import json
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://kizwond.github.io/dotimoti-legal/dotidoit/privacy/'
+WORDMARK = 'motidoit-wordmark.svg'
+WORDMARK_KEY = sha256((ROOT/'dotidoit/privacy'/WORDMARK).read_bytes()).hexdigest()[:12]
 LANGUAGES = [
     ('ko', '', '한국어', '개인정보처리방침', '시행일: 2026년 11월 10일'),
     ('en', 'en/', 'English', 'Privacy Policy', 'Effective November 10, 2026'),
@@ -52,6 +55,7 @@ def render(language, sources):
     nav = ''.join(f'<a href="{BASE}{p}" lang="{c}" hreflang="{c}"' + (' aria-current="page"' if c == code else '') + f'>{e(n)}</a>' for c,p,n,_,_ in LANGUAGES)
     alternates = ''.join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{p}">' for c,p,_,_,_ in LANGUAGES)
     apps = app_navigation("dotidoit", path)
+    wordmark_url = f'{"../" if path else "./"}{WORDMARK}?v={WORDMARK_KEY}'
     content = article(code, sources[code])
     # Preserve the historic root #ko and #en anchors used by existing installations/bookmarks.
     if code == 'ko':
@@ -62,7 +66,8 @@ def render(language, sources):
 <link rel="alternate" hreflang="x-default" href="{BASE}">
 <style>
 *{{box-sizing:border-box}}body{{margin:0;background:#fbfdfc;color:#17202f;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75;overflow-wrap:anywhere}}main{{max-width:920px;margin:auto;padding:40px 20px 72px}}header,footer{{border-bottom:1px solid #e4e7ec;padding-bottom:24px;margin-bottom:28px}}h1{{font-size:clamp(30px,6vw,54px);line-height:1.2;letter-spacing:-.03em}}h2{{font-size:24px;margin:32px 0 12px;line-height:1.4}}p,li{{font-size:16px}}p{{margin:0 0 14px}}ul{{padding-left:22px}}nav{{display:flex;flex-wrap:wrap;gap:8px 16px}}a{{color:#115e59}}a[aria-current]{{font-weight:800}}.muted,footer{{color:#667085}}.divider{{border-top:1px solid #e4e7ec;margin-top:52px;padding-top:20px}}footer{{border-top:1px solid #e4e7ec;border-bottom:0;margin-top:40px;padding-top:20px}}
-</style></head><body><main><header><p class="muted">MotiDoit · opensky</p><h1>{e(title)}</h1><p>{e(effective)}</p><p>{e(NOTICES[code])}</p><p>{e(CLARIFICATIONS[code])}</p>{apps}<nav aria-label="{e(LANGUAGE_LABELS[code])}">{nav}</nav></header>
+.wordmark{{display:block;width:120px;max-width:100%;height:auto;margin-bottom:10px}}
+</style></head><body><main><header><img class="wordmark" src="{wordmark_url}" width="120" height="27" alt=""><p class="muted">MotiDoit · opensky</p><h1>{e(title)}</h1><p>{e(effective)}</p><p>{e(NOTICES[code])}</p><p>{e(CLARIFICATIONS[code])}</p>{apps}<nav aria-label="{e(LANGUAGE_LABELS[code])}">{nav}</nav></header>
 {content}
 <footer>© opensky · <a href="mailto:eonseok.yoon@opensky.co.kr">eonseok.yoon@opensky.co.kr</a></footer></main></body></html>
 '''
