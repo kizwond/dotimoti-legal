@@ -2,7 +2,7 @@
   "language": "ja",
   "effectiveDate": "2026-11-27",
   "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/ja/",
-  "deletionUrl": "https://220.85.48.155/dotimoti-api/next/account/delete/",
+  "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "アカウント削除",
   "versionCode": 100,
   "sections": [
