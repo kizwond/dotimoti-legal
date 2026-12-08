@@ -4,27 +4,28 @@
   "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/vi/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Xóa tài khoản",
-  "versionCode": 100,
+  "versionCode": 192,
   "sections": [
     {
       "title": "1. Phạm vi và nguyên tắc",
       "paragraphs": [
-        "com.dotimoti.app.next · MotiDoti cung cấp nhiệm vụ, bài tập và bản ghi riêng theo tài khoản cùng tính năng đăng mạng xã hội tùy chọn. Không bao gồm nhiệm vụ chung hoặc quyên góp.",
-        "Nhiệm vụ và ghi chép riêng được lưu trong tài khoản. Chúng không công khai cho đến khi bạn đăng.",
-        "Giữ kín mật khẩu. Cấm nội dung bất hợp pháp, quấy rối và xâm phạm quyền. Báo cáo nội dung hoặc người dùng để nhân viên xem xét. Chặn ngăn nhắn tin, bình luận và ủng hộ hai chiều."
+        "com.opensky.motidoti · MotiDoti cung cấp nhiệm vụ, bài tập và bản ghi riêng theo tài khoản cùng tính năng đăng mạng xã hội tùy chọn. Không bao gồm nhiệm vụ chung hoặc quyên góp.",
+        "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
+        "MotiDoti dành cho người từ đủ 18 tuổi."
       ],
       "bullets": []
     },
     {
       "title": "Ghi chép riêng tư của tài khoản",
       "paragraphs": [
-        "Nhiệm vụ và ghi chép riêng được lưu trong tài khoản. Chúng không công khai cho đến khi bạn đăng.",
+        "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
         "Đặt hạn chót và số lần mục tiêu, có thể thêm mục tiêu thực hiện hằng ngày. Khi không đặt mục tiêu, lưu bản ghi được tính là một lần thực hiện. Đổi tiêu chí có thể đánh giá lại lịch sử mùa hiện tại; bảng tin và bài đăng đã tạo giữ nguyên bản chụp.",
         "Dữ liệu nhập gồm mục tiêu chí và các mục bạn thêm. Văn bản, tên, định dạng và đơn vị tùy chỉnh được lưu cùng bản ghi. Đổi tên không thay đổi nguồn dữ liệu gốc hoặc bài đã đăng.",
         "Nhiệm vụ và bài tập: tên, mô tả, ảnh bìa, mục tiêu, hạn chót, các bước, thời lượng, số lần lặp và cài đặt thực hiện. Kết quả: thời điểm bắt đầu/kết thúc, thời gian đã qua, trạng thái hoàn thành, bộ đếm, ghi chú, ảnh và bản sao chỉnh sửa.",
         "Tùy chức năng đã bật: tọa độ và thời điểm di chuyển, lộ trình, quãng đường, tốc độ, nhịp độ, độ cao, bước chân, tầng và số lần lặp. Dữ liệu Health Connect tùy chọn gồm nhịp tim, bước chân, quãng đường, calo hoạt động và tổng calo, tốc độ, độ cao tích lũy, ứng dụng nguồn, khoảng thời gian, trạng thái và chất lượng truy vấn. Lưu tổng và số mẫu thực tế để tính trung bình theo kỳ, phân biệt với dữ liệu điện thoại.",
         "Cũng lưu giờ nhắc, mã thẻ NFC và nhiệm vụ liên kết, âm thanh, báo thức, Không làm phiền, mã cài đặt ứng dụng, nhiệm vụ và bản ghi. Các mã này không dùng làm mã quảng cáo.",
-        "Tệp đính kèm bài đăng: ảnh và video gốc, đoạn được chọn, bố cục, độ tối, tắt tiếng và cài đặt chữ, bản ghi hoặc nhãn dán."
+        "Tệp đính kèm bài đăng: ảnh và video gốc, đoạn được chọn, bố cục, độ tối, tắt tiếng và cài đặt chữ, bản ghi hoặc nhãn dán.",
+        "Trên iOS, khi được bạn cho phép, chúng tôi đọc số bước, quãng đường đi bộ và chạy, tốc độ, nhịp tim, năng lượng hoạt động và năng lượng nghỉ từ HealthKit để tạo bản ghi và thống kê cho nhiệm vụ bạn chọn. Các giá trị nhập vào, thẻ bản ghi và bản tổng hợp có chứa những giá trị này được giữ trong dữ liệu riêng tư của tài khoản. Chúng không xuất hiện trên bảng tin xã hội và không dùng cho quảng cáo. Bạn có thể thu hồi quyền trong ứng dụng Sức khỏe trên iOS và xóa bản ghi đã nhập trong MotiDoti."
       ],
       "bullets": []
     },
@@ -48,7 +49,7 @@
       "title": "5. Ảnh, video và các quyền khác",
       "paragraphs": [],
       "bullets": [
-        "Video đã chọn được sao chép vào vùng lưu trữ riêng của ứng dụng. Cắt video và ghép bản ghi được xử lý trên thiết bị. Tệp gốc đính kèm và thiết lập chỉnh sửa được lưu riêng trong tài khoản. Khi đăng hoặc chia sẻ ra ngoài, chỉ nội dung đã chọn được gửi đi; bản gốc trong thư viện không bị sửa.",
+        "Video đã chọn được sao chép vào vùng lưu trữ riêng của ứng dụng. Cắt video và ghép bản ghi được xử lý trên thiết bị. Tệp gốc đính kèm và thiết lập chỉnh sửa được lưu riêng trong tài khoản. Khi đăng hoặc chia sẻ ra ngoài, chỉ nội dung đã chọn được gửi đi; bản gốc trong thư viện không bị sửa. Video mới đính kèm có thể được nén trên thiết bị để tiết kiệm dung lượng. Toàn bộ thời lượng được giữ để chỉnh sửa lại, nhưng bản trong ứng dụng và bản sao lưu có thể có chất lượng thấp hơn bản gốc trong album. Video trong bài đăng cũ và bản gốc trong album không thay đổi.",
         "Ảnh chụp bằng MotiDoti, kể cả chụp tự động đã bật, còn được sao chép vào Pictures/모티도티 sau khi lưu bản ghi. Ảnh nhập từ thư viện không bị lưu trùng vào thư viện. Bản sao đính kèm và thiết lập chỉnh sửa được lưu riêng trong tài khoản.",
         "Thông báo, rung và báo thức chính xác đã cho phép hỗ trợ nhắc nhiệm vụ và điều khiển hoạt động. Đo lường và âm thanh đang chạy có thể tiếp tục qua dịch vụ tiền cảnh khi màn hình tắt. Ứng dụng hiện tại không dùng quyền báo thức toàn màn hình.",
         "Quyền máy ảnh và hoạt động thể chất phục vụ chụp ảnh và đo bước chân đã chọn. NFC chỉ đọc thẻ do bạn liên kết để mở nhiệm vụ. Quyền Không làm phiền tùy chọn điều chỉnh chế độ trong khi hoạt động. Bạn có thể thu hồi quyền trong cài đặt Android."
@@ -57,8 +58,7 @@
     {
       "title": "6. Nhiệm vụ chính thức tích hợp và cập nhật",
       "paragraphs": [
-        "Danh sách nhiệm vụ chính thức, cài đặt mặc định và hình minh họa được tích hợp trong ứng dụng. Mở danh sách hay chọn các hình này không kết nối máy chủ. Nhiệm vụ chính thức mới được thêm qua bản cập nhật ứng dụng. Việc xem danh sách không gửi nhiệm vụ riêng, kết quả, ảnh, dữ liệu sức khỏe hay mã tài khoản ra ngoài. APK phân phối trực tiếp có thể kiểm tra cập nhật và tải APK khi bạn yêu cầu; máy chủ phân phối có thể xử lý IP, thời điểm, đường dẫn yêu cầu và thông tin HTTP thông thường. Ưu tiên cục bộ không có nghĩa là không kết nối Internet.",
-        "Bản phát triển kiểm tra máy chủ cập nhật riêng của MotiDoti Next qua HTTPS. Chỉ tải APK khi bạn chọn cập nhật, xác minh mã băm, định danh và chứng chỉ ký của ứng dụng đã cài, rồi cài sau khi Android xác nhận. Yêu cầu gồm thông tin kết nối thông thường như IP và thời gian, không gửi bản ghi riêng tư hay thông tin xác thực. Danh mục nhiệm vụ chính thức tích hợp vẫn dùng được ngoại tuyến."
+        "Danh sách nhiệm vụ chính thức, cài đặt mặc định và hình minh họa được tích hợp trong ứng dụng. Mở danh sách hay chọn các hình này không kết nối máy chủ. Nhiệm vụ chính thức mới được thêm qua bản cập nhật ứng dụng. Việc xem danh sách không gửi nhiệm vụ riêng, kết quả, ảnh, dữ liệu sức khỏe hay mã tài khoản ra ngoài. APK phân phối trực tiếp có thể kiểm tra cập nhật và tải APK khi bạn yêu cầu; máy chủ phân phối có thể xử lý IP, thời điểm, đường dẫn yêu cầu và thông tin HTTP thông thường. Ưu tiên cục bộ không có nghĩa là không kết nối Internet."
       ],
       "bullets": []
     },
@@ -73,7 +73,7 @@
     {
       "title": "Bản ghi riêng và chia sẻ bên ngoài",
       "paragraphs": [
-        "Nhiệm vụ và ghi chép riêng được lưu trong tài khoản. Chúng không công khai cho đến khi bạn đăng.",
+        "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
         "Khi chọn chia sẻ hoặc xuất ra ngoài, dữ liệu được gửi đến ứng dụng hay vị trí bạn chọn. GPX có thể chứa tọa độ và thời gian chính xác ngay cả khi ẩn nền bản đồ. Hãy kiểm tra người nhận và phạm vi; không thể thu hồi bản sao đã chia sẻ."
       ],
       "bullets": []
@@ -81,8 +81,8 @@
     {
       "title": "Lưu trữ và xóa tài khoản",
       "paragraphs": [
-        "Nhiệm vụ và ghi chép riêng được lưu trong tài khoản. Chúng không công khai cho đến khi bạn đăng.",
-        "Yêu cầu xóa trong Cài đặt hoặc trên web. Quyền truy cập và bài công khai dừng ngay. Đăng nhập trong 30 ngày sẽ hủy yêu cầu. Sau đó xóa tài khoản, bản ghi, bài đăng, bình luận, ủng hộ, hội thoại và tệp. Không xóa ảnh gốc trong thư viện.",
+        "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
+        "Bạn có thể yêu cầu xóa tài khoản trong Cài đặt hoặc trên trang web. Trên web, xác minh bằng mật khẩu hoặc email đã liên kết. Khi gửi yêu cầu, quyền truy cập và hiển thị bài viết bị tạm dừng. Đăng nhập trong vòng 30 ngày sẽ hủy yêu cầu. Sau thời gian chờ, hệ thống xóa bản ghi tài khoản rồi xóa các tệp đính kèm trên máy chủ. Bản sao lưu cơ sở dữ liệu hết hạn theo lịch sao lưu. Hồ sơ báo cáo hoặc kiểm toán có thể được giữ lại khi cần. Tệp gốc trong thư viện không bị ảnh hưởng.",
         "Gỡ ứng dụng hoặc xóa dữ liệu ứng dụng trên thiết bị không xóa tài khoản hay bản ghi trên máy chủ. Hãy dùng chức năng xóa tài khoản để xóa dữ liệu đó. Bản gốc thư viện, dữ liệu gốc Health Connect và bản sao đã chia sẻ phải được quản lý tại từng nơi. Bản sao trên thiết bị không dùng sao lưu tự động Android."
       ],
       "bullets": []
@@ -97,6 +97,7 @@
     {
       "title": "11. Dịch vụ ngoài và thông tin hỏi đáp",
       "paragraphs": [
+        "Bản ghi tài khoản và thông tin tệp đính kèm được lưu trong AWS RDS tại Seoul. Các tệp tải lên được lưu trong AWS S3 riêng tư. Amazon SES gửi thư xác minh và khôi phục tài khoản từ moti-auth@opensky.co.kr.",
         "Bản đồ dùng OpenStreetMap và địa hình Amazon. Quyền sức khỏe tùy chọn dùng Android. Yêu cầu HTTPS chứa IP và thời điểm yêu cầu.",
         "Chính sách này được công bố trên GitHub Pages; GitHub có thể xử lý địa chỉ IP và thông tin kết nối thông thường khi truy cập. Cùng nội dung được tích hợp trong ứng dụng để đọc ngoại tuyến. MotiDoti hiện không có SDK quảng cáo hoặc phân tích hành vi."
       ],
@@ -113,8 +114,8 @@
       "title": "13. Đơn vị vận hành và liên hệ",
       "paragraphs": [
         "Đơn vị vận hành: opensky",
-        "Email riêng tư: eonseok.yoon@opensky.co.kr",
-        "Dịch vụ: MotiDoti · Gói Android: com.dotimoti.app.next"
+        "Email riêng tư: moti-support@opensky.co.kr",
+        "Dịch vụ: MotiDoti · Gói Android: com.opensky.motidoti"
       ],
       "bullets": []
     },
@@ -133,9 +134,11 @@
       "paragraphs": [
         "ID · Đăng ký và khôi phục tài khoản sử dụng ID, mật khẩu, tên hiển thị và email đã xác minh. Mật khẩu được băm trên máy chủ. Mã xác minh có hạn dùng; đổi mật khẩu sẽ đăng xuất mọi thiết bị.",
         "Máy chủ trả về hồ sơ và thông tin xác thực phiên. Token truy cập chỉ ở trong bộ nhớ. Chỉ thông tin làm mới đã mã hóa và hồ sơ được lưu trong vùng riêng của ứng dụng, không nằm trong sao lưu Android hay bản sao lưu bản ghi xuất ra. Không lưu mật khẩu. Thông tin xác thực đã lưu được gắn với máy chủ tương ứng.",
-        "Nhiệm vụ và ghi chép riêng được lưu trong tài khoản. Chúng không công khai cho đến khi bạn đăng.",
-        "Yêu cầu xóa trong Cài đặt hoặc trên web. Quyền truy cập và bài công khai dừng ngay. Đăng nhập trong 30 ngày sẽ hủy yêu cầu. Sau đó xóa tài khoản, bản ghi, bài đăng, bình luận, ủng hộ, hội thoại và tệp. Không xóa ảnh gốc trong thư viện.",
-        "Khi bạn chọn đăng nhập bằng Google, Google cung cấp mã định danh tài khoản duy nhất, email và tên hiển thị. Chúng tôi dùng chúng để đăng nhập hoặc liên kết tài khoản. Chúng tôi không nhận hay lưu mật khẩu Google của bạn."
+        "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
+        "Bạn có thể yêu cầu xóa tài khoản trong Cài đặt hoặc trên trang web. Trên web, xác minh bằng mật khẩu hoặc email đã liên kết. Khi gửi yêu cầu, quyền truy cập và hiển thị bài viết bị tạm dừng. Đăng nhập trong vòng 30 ngày sẽ hủy yêu cầu. Sau thời gian chờ, hệ thống xóa bản ghi tài khoản rồi xóa các tệp đính kèm trên máy chủ. Bản sao lưu cơ sở dữ liệu hết hạn theo lịch sao lưu. Hồ sơ báo cáo hoặc kiểm toán có thể được giữ lại khi cần. Tệp gốc trong thư viện không bị ảnh hưởng.",
+        "Khi bạn chọn đăng nhập bằng Google, Google cung cấp mã định danh tài khoản duy nhất, email và tên hiển thị. Chúng tôi dùng chúng để đăng nhập hoặc liên kết tài khoản. Chúng tôi không nhận hay lưu mật khẩu Google của bạn.",
+        "Khi bạn chọn Đăng nhập bằng Apple trên iOS, chúng tôi dùng mã định danh tài khoản và địa chỉ email được Apple xác minh để đăng nhập, liên kết tài khoản hiện có và khôi phục tài khoản. Nếu bạn chọn Ẩn email, chúng tôi nhận được địa chỉ chuyển tiếp. Mã làm mới của Apple được mã hóa trên máy chủ để có thể thu hồi liên kết.",
+        "Khi bạn yêu cầu xóa tài khoản đã liên kết với Apple, chúng tôi cũng yêu cầu thu hồi mã đăng nhập Apple. Bạn có thể quản lý dữ liệu sức khỏe gốc trong ứng dụng Sức khỏe."
       ],
       "bullets": []
     },
@@ -143,11 +146,12 @@
       "title": "16. Chia sẻ SNS tùy chọn",
       "paragraphs": [
         "Khi đăng, ảnh đã chọn, video đã chỉnh sửa, thẻ bản ghi và nội dung được tải lên. Bài viết nhiệm vụ chia sẻ cả mục tiêu, cài đặt đo và cấu hình quy trình để người khác thêm nhiệm vụ. Không tải lên GPS gốc, mẫu sức khỏe hay bản ghi kết quả gốc.",
-        "Bài thường theo phạm vi công khai hoặc người theo dõi đã duyệt. Nghỉ SNS có thể ẩn bài, dừng bình luận mà không xóa lịch sử. Bài xác nhận chiến dịch vẫn công khai và cho bình luận.",
+        "Chọn phạm vi cho từng bài: công khai, người theo dõi đã được chấp thuận hoặc riêng tư. Bạn có thể đổi khi chỉnh sửa. Khi tạm nghỉ, người khác không thấy các bài của bạn. Khi quay lại, phạm vi và cài đặt bình luận cũ được khôi phục.",
+        "Mặc định bài viết được công khai. Chỉ bạn mới xem được bài viết riêng tư. Khi tạm nghỉ mạng xã hội, bạn vẫn có thể bình luận và cổ vũ bài viết của người khác.",
         "Không tự chuyển hàng loạt bài bị giới hạn thành công khai.",
-        "Phạm vi áp dụng cho bài cũ và mới. Lưu trữ ẩn bài và bản ghi riêng, giữ phản hồi chỉ đọc. Hủy đăng xóa phản hồi và trả về bản ghi riêng. Không thể thu hồi bản đã tải hoặc chia sẻ.",
+        "Bạn có thể xem bài đã lưu trữ và lượt tương tác ở chế độ chỉ đọc. Bài riêng tư chỉ mình bạn thấy. Không thể thu hồi bản sao đã tải xuống hoặc đã chia sẻ bên ngoài MotiDoti.",
         "Bản sao theo tài khoản thử đăng lại không trùng. Đăng xuất tách biệt các tài khoản. Xóa bài giữ bản gốc riêng; xóa tài khoản sẽ xóa bản gốc sau thời gian chờ.",
-        "Bản ghi riêng và bài SNS sửa riêng; bạn chọn sao chép thay đổi. Dữ liệu đo gốc không đổi. Thêm nhiệm vụ được chia sẻ tạo nhiệm vụ độc lập của bạn."
+        "Bạn có thể chọn dữ liệu quản lý, số đo, dữ liệu đếm và quy trình xuất hiện trong bài viết. Khi chỉnh sửa, bạn có thể đổi phạm vi hiển thị. Các số đo gốc được giữ nguyên."
       ],
       "bullets": []
     },

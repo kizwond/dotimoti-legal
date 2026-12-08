@@ -4,27 +4,28 @@
   "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/es/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Eliminar cuenta",
-  "versionCode": 100,
+  "versionCode": 192,
   "sections": [
     {
       "title": "1. Alcance y principios",
       "paragraphs": [
-        "com.dotimoti.app.next · MotiDoti ofrece misiones, rutinas y registros privados vinculados a tu cuenta, con publicaciones opcionales en la red social. No incluye misiones conjuntas ni donaciones.",
-        "Tus misiones y registros privados se guardan en tu cuenta. No se publican hasta que tú lo decidas.",
-        "Protege tu contraseña. Se prohíben contenidos ilegales, acoso e infracciones de derechos. Denuncia contenidos o usuarios al personal. Bloquear impide mensajes, comentarios y apoyos en ambos sentidos."
+        "com.opensky.motidoti · MotiDoti ofrece misiones, rutinas y registros privados vinculados a tu cuenta, con publicaciones opcionales en la red social. No incluye misiones conjuntas ni donaciones.",
+        "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
+        "MotiDoti está disponible para personas mayores de 18 años, incluidas las de 18 años."
       ],
       "bullets": []
     },
     {
       "title": "Registros privados de la cuenta",
       "paragraphs": [
-        "Tus misiones y registros privados se guardan en tu cuenta. No se publican hasta que tú lo decidas.",
+        "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
         "Define una fecha límite y un número objetivo, y opcionalmente una meta diaria. Sin meta, guardar un registro cuenta como una realización. Cambiar el criterio puede reevaluar el historial de la temporada; los feeds y publicaciones existentes conservan sus copias originales.",
         "Los datos de entrada incluyen el criterio y los campos que añadas. Los textos, nombres, formatos y unidades personalizados se guardan con los registros. Renombrar un campo no cambia su origen ni las publicaciones anteriores.",
         "Misiones y rutinas: nombres, descripciones, portadas, objetivos, plazos, pasos, duraciones, repeticiones y ajustes de ejecución. Registros: horas de inicio y fin, tiempo transcurrido, estado de finalización, contadores, notas, fotos y copias de edición.",
         "Según las mediciones activadas: coordenadas y horas de desplazamiento, rutas, distancia, velocidad, ritmo, altitud, pasos, pisos y repeticiones. Las importaciones opcionales de Health Connect incluyen pulso, pasos, distancia, calorías activas y totales, velocidad, desnivel positivo, aplicaciones de origen, intervalos y estado o calidad de lectura. Se conservan sumas y cantidades de muestras reales para calcular medias del período, distinguiendo las mediciones del teléfono.",
         "También se guardan horarios de recordatorios, identificadores NFC y sus misiones, sonidos, alarmas, ajustes de No molestar e identificadores locales de instalación, misión y registro. Estos no se usan como identificadores publicitarios.",
-        "Adjuntos de las publicaciones: fotos y vídeos originales, segmentos seleccionados, disposición, oscurecimiento, silencio y ajustes de texto, registros o pegatinas."
+        "Adjuntos de las publicaciones: fotos y vídeos originales, segmentos seleccionados, disposición, oscurecimiento, silencio y ajustes de texto, registros o pegatinas.",
+        "En iOS, con tu permiso, leemos de HealthKit los pasos, la distancia al caminar o correr, la velocidad, la frecuencia cardiaca y la energía activa y en reposo para generar registros y estadísticas de las misiones que elijas. Los valores importados y las tarjetas y resúmenes que los contienen quedan en los registros privados de tu cuenta. Se excluyen del feed social y de la publicidad. Puedes revocar el acceso en la app Salud de iOS y borrar los registros importados desde MotiDoti."
       ],
       "bullets": []
     },
@@ -48,7 +49,7 @@
       "title": "5. Fotos, vídeos y otros permisos",
       "paragraphs": [],
       "bullets": [
-        "Los vídeos elegidos se copian al almacenamiento privado de la aplicación. El recorte y la superposición de registros se procesan en el dispositivo. Los originales adjuntos y los ajustes se guardan de forma privada en tu cuenta. Al publicar o compartir se envían solo los medios y registros elegidos; no se modifican los originales de la galería.",
+        "Los vídeos elegidos se copian al almacenamiento privado de la aplicación. El recorte y la superposición de registros se procesan en el dispositivo. Los originales adjuntos y los ajustes se guardan de forma privada en tu cuenta. Al publicar o compartir se envían solo los medios y registros elegidos; no se modifican los originales de la galería. Los vídeos nuevos pueden comprimirse en el dispositivo para ahorrar espacio. Se conserva su duración completa para editarlos, pero la copia de la aplicación y las copias de seguridad pueden tener menor calidad que el original del álbum. Los vídeos ya guardados y los originales del álbum no cambian.",
         "Las fotos tomadas con MotiDoti, incluida la captura automática activada, se copian también a Pictures/모티도티 tras guardar el registro. Las fotos importadas no se duplican en la galería. Las copias adjuntas y los ajustes se guardan de forma privada en la cuenta.",
         "Las notificaciones, la vibración y las alarmas exactas autorizadas permiten recordatorios y controles de actividad. Las mediciones y el audio activos pueden continuar mediante un servicio en primer plano con la pantalla apagada. La aplicación actual no usa permiso de alarma a pantalla completa.",
         "Los permisos de cámara y actividad física permiten las capturas y mediciones de pasos elegidas. NFC solo lee una etiqueta que hayas vinculado para abrir una misión. El acceso opcional a No molestar ajusta ese modo durante la actividad. Puedes revocar los permisos en los ajustes de Android."
@@ -57,8 +58,7 @@
     {
       "title": "6. Misiones oficiales integradas y actualizaciones",
       "paragraphs": [
-        "El catálogo público de misiones, los ajustes predeterminados y las ilustraciones están incluidos en la aplicación. Abrir el catálogo o elegir sus imágenes no conecta con un servidor. Las nuevas misiones oficiales llegan mediante actualizaciones de la aplicación. Consultar el catálogo no envía misiones personales, registros, fotos, datos de salud ni tokens de cuenta al exterior. Los APK de distribución directa pueden comprobar actualizaciones y descargar un APK cuando se solicita; los servidores de distribución pueden procesar IP, hora y ruta de la petición y datos HTTP ordinarios. Priorizar el almacenamiento local no significa ausencia de conexiones a Internet.",
-        "Esta versión de desarrollo consulta el servidor exclusivo de MotiDoti Next mediante HTTPS. Solo descarga el APK cuando eliges actualizar, verifica su hash, identidad y certificado de firma de la app instalada, y lo instala tras la confirmación de Android. Las solicitudes incluyen datos normales de conexión como IP y hora, sin registros privados ni credenciales. El catálogo oficial incluido funciona sin conexión."
+        "El catálogo público de misiones, los ajustes predeterminados y las ilustraciones están incluidos en la aplicación. Abrir el catálogo o elegir sus imágenes no conecta con un servidor. Las nuevas misiones oficiales llegan mediante actualizaciones de la aplicación. Consultar el catálogo no envía misiones personales, registros, fotos, datos de salud ni tokens de cuenta al exterior. Los APK de distribución directa pueden comprobar actualizaciones y descargar un APK cuando se solicita; los servidores de distribución pueden procesar IP, hora y ruta de la petición y datos HTTP ordinarios. Priorizar el almacenamiento local no significa ausencia de conexiones a Internet."
       ],
       "bullets": []
     },
@@ -73,7 +73,7 @@
     {
       "title": "Registros privados y uso compartido externo",
       "paragraphs": [
-        "Tus misiones y registros privados se guardan en tu cuenta. No se publican hasta que tú lo decidas.",
+        "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
         "Al compartir o exportar, los datos se envían a la aplicación o destino elegido. Un GPX puede incluir coordenadas y horas exactas aunque el fondo del mapa esté oculto. Revisa los destinatarios y el alcance; las copias compartidas no se pueden recuperar."
       ],
       "bullets": []
@@ -81,8 +81,8 @@
     {
       "title": "Conservación y eliminación de la cuenta",
       "paragraphs": [
-        "Tus misiones y registros privados se guardan en tu cuenta. No se publican hasta que tú lo decidas.",
-        "Solicita la eliminación en Ajustes o en la web. Se suspenden el acceso y los posts públicos. Entrar antes de 30 días cancela la solicitud. Después se eliminan cuenta, registros, posts, comentarios, apoyos, chats y adjuntos. La galería no cambia.",
+        "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
+        "Puedes solicitar la eliminación en Ajustes o en el sitio web. En el sitio, confirma tu identidad con la contraseña o el correo vinculado a tu cuenta. La solicitud suspende el acceso y la visibilidad de tus publicaciones. Si inicias sesión en 30 días, se cancela. Tras ese plazo, el servicio elimina los registros y después elimina los archivos adjuntos. Las copias de seguridad de la base de datos caducan según su calendario. Los registros de denuncias o auditorías pueden conservarse cuando sea necesario. Los originales de la galería se conservan.",
         "Desinstalar la aplicación o borrar sus datos del dispositivo no elimina la cuenta ni los registros del servidor. Usa la eliminación de cuenta para borrar esos datos. Los originales de la galería, Health Connect y las copias compartidas se gestionan en sus respectivos destinos. Las copias del dispositivo no usan la copia automática de Android."
       ],
       "bullets": []
@@ -97,6 +97,7 @@
     {
       "title": "11. Servicios externos y consultas",
       "paragraphs": [
+        "Los registros de la cuenta y los metadatos adjuntos se guardan en AWS RDS en Seúl. Los archivos se guardan en AWS S3 privado. Amazon SES envía los correos de verificación y recuperación desde moti-auth@opensky.co.kr.",
         "Los mapas usan OpenStreetMap y relieve de Amazon. Los permisos opcionales de salud usan Android. Las solicitudes HTTPS incluyen IP y hora.",
         "Esta política se publica en GitHub Pages, donde GitHub puede procesar direcciones IP y datos normales de conexión. El mismo texto está incluido en la aplicación para leerlo sin conexión. MotiDoti no incluye actualmente SDK de publicidad ni análisis de comportamiento."
       ],
@@ -113,8 +114,8 @@
       "title": "13. Operador y contacto de privacidad",
       "paragraphs": [
         "Operador: opensky",
-        "Correo de privacidad: eonseok.yoon@opensky.co.kr",
-        "Servicio: MotiDoti · Paquete Android: com.dotimoti.app.next"
+        "Correo de privacidad: moti-support@opensky.co.kr",
+        "Servicio: MotiDoti · Paquete Android: com.opensky.motidoti"
       ],
       "bullets": []
     },
@@ -133,9 +134,11 @@
       "paragraphs": [
         "ID · El registro y la recuperación usan tu ID, contraseña, nombre visible y correo verificado. Las contraseñas se procesan como hashes en el servidor. Los códigos caducan; cambiar la contraseña cierra las sesiones en todos los dispositivos.",
         "El servidor devuelve el perfil y las credenciales de sesión. El token de acceso permanece en memoria. Solo se guardan la credencial de renovación cifrada y el perfil en el almacenamiento privado, excluidos de las copias de Android y de registros exportados. No se guardan contraseñas. Las credenciales quedan vinculadas a su servidor.",
-        "Tus misiones y registros privados se guardan en tu cuenta. No se publican hasta que tú lo decidas.",
-        "Solicita la eliminación en Ajustes o en la web. Se suspenden el acceso y los posts públicos. Entrar antes de 30 días cancela la solicitud. Después se eliminan cuenta, registros, posts, comentarios, apoyos, chats y adjuntos. La galería no cambia.",
-        "Al elegir iniciar sesión con Google, recibimos su identificador único, correo y nombre. Los usamos para iniciar sesión o vincular tu cuenta. Nunca recibimos ni guardamos tu contraseña de Google."
+        "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
+        "Puedes solicitar la eliminación en Ajustes o en el sitio web. En el sitio, confirma tu identidad con la contraseña o el correo vinculado a tu cuenta. La solicitud suspende el acceso y la visibilidad de tus publicaciones. Si inicias sesión en 30 días, se cancela. Tras ese plazo, el servicio elimina los registros y después elimina los archivos adjuntos. Las copias de seguridad de la base de datos caducan según su calendario. Los registros de denuncias o auditorías pueden conservarse cuando sea necesario. Los originales de la galería se conservan.",
+        "Al elegir iniciar sesión con Google, recibimos su identificador único, correo y nombre. Los usamos para iniciar sesión o vincular tu cuenta. Nunca recibimos ni guardamos tu contraseña de Google.",
+        "Al iniciar sesión con Apple en iOS, utilizamos el identificador de la cuenta y el correo verificado por Apple para iniciar sesión, vincular una cuenta existente y recuperarla. Si eliges Ocultar mi correo electrónico, recibimos una dirección de retransmisión. Guardamos cifrado el token de actualización de Apple en el servidor para poder revocar la vinculación.",
+        "Si solicitas eliminar una cuenta vinculada con Apple, también solicitamos la revocación del token de inicio de sesión de Apple. Puedes gestionar los datos de salud originales en la app Salud."
       ],
       "bullets": []
     },
@@ -143,11 +146,12 @@
       "title": "16. Uso opcional de SNS",
       "paragraphs": [
         "Al publicar se suben las fotos seleccionadas, los vídeos editados, las tarjetas y el texto. También se comparte la configuración de la misión para que otros puedan añadirla. No se suben GPS original, muestras de salud ni registros originales.",
-        "Los posts normales siguen la audiencia pública o de seguidores aprobados. El descanso SNS oculta posts o pausa comentarios sin borrar historial. Las pruebas de campaña siguen públicas con comentarios.",
+        "Elige la visibilidad de cada publicación: pública, solo para seguidores aprobados o privada. Puedes cambiarla al editar. Una pausa oculta tus publicaciones a los demás. Al volver se restauran la visibilidad y los comentarios de cada publicación.",
+        "La visibilidad predeterminada es pública. Solo tú puedes ver tus publicaciones privadas. Durante una pausa de la red social puedes seguir comentando o animando las publicaciones de otras personas.",
         "Los posts restringidos no se hacen públicos de forma masiva.",
-        "La audiencia afecta posts pasados y futuros. Archivar oculta el post y feed privado, conservando reacciones de solo lectura. Despublicar borra reacciones y devuelve el feed privado. No se recuperan copias descargadas o compartidas.",
+        "Solo tú puedes consultar tus publicaciones archivadas y sus reacciones, en modo de solo lectura. Un registro privado solo es visible para ti. Las copias descargadas o compartidas fuera de MotiDoti no se pueden retirar.",
         "Una copia por cuenta reintenta publicaciones sin duplicados. Las cuentas se aíslan al salir. Borrar un post conserva el original privado; eliminar la cuenta lo borra tras el plazo.",
-        "El feed privado y el post SNS se editan por separado; eliges si copias los cambios. Las mediciones originales no cambian. Añadir una misión compartida crea tu misión independiente."
+        "Puedes elegir los datos de gestión, las mediciones, los recuentos y las rutinas que se incluyen en la publicación. Puedes cambiar su visibilidad al editarla. La edición conserva las mediciones originales."
       ],
       "bullets": []
     },

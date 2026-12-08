@@ -4,21 +4,21 @@
   "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/en/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Delete account",
-  "versionCode": 100,
+  "versionCode": 192,
   "sections": [
     {
       "title": "1. Scope and principles",
       "paragraphs": [
-        "com.dotimoti.app.next · MotiDoti provides account-based missions, routines and private records, with optional SNS sharing. Joint missions and donations are not included.",
-        "Your missions and private records are stored in your account. They stay private until you publish them.",
-        "Keep your password private. Illegal content, harassment and rights violations are prohibited. Report content or users for staff review. Blocking prevents messages, comments and cheers in both directions."
+        "com.opensky.motidoti · MotiDoti provides account-based missions, routines and private records, with optional SNS sharing. Joint missions and donations are not included.",
+        "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
+        "MotiDoti is for people aged 18 and over."
       ],
       "bullets": []
     },
     {
       "title": "Private account records",
       "paragraphs": [
-        "Your missions and private records are stored in your account. They stay private until you publish them.",
+        "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
         "Set a deadline and target count, and optionally a daily performance target. Without a target, saving a record counts as a performance. Changing the criterion can re-evaluate this season's history; existing feeds and posts keep their snapshots.",
         "Input data contains the criterion item and fields you add. Custom text, names, formats and units are stored with your records. Renaming a field does not change its original source or previously published posts."
       ],
@@ -47,7 +47,8 @@
         "After you consent to the selected data types and grant access, the app reads heart rate, steps, distance, active and total calories, speed and elevation gained already stored in Health Connect. Automatic recording follows the consent, access and calendar-day scope described in section 14; heart rate and speed averages use actual source samples. It does not connect directly to a wearable or receive account credentials for apps such as Zepp. Data may also originate from phone apps; contributing apps are shown and wearable origin is not guaranteed.",
         "Health summaries for user-started runs use the run's start and end times. To find heart-rate or calorie records spanning that window, the app can also query accessible records that began before the run. Unrelated earlier records may be returned during that search; the app retains selected activity-related samples, summaries, intervals, provenance and diagnostic information, not a wholesale copy of all past health history.",
         "Access is read-only: the app does not write to Health Connect or delete its source records. Permission alone does not guarantee synchronization or available data. Source-app delays and interval resolution can cause missing or estimated results; you can import again.",
-        "Health data supports activity records, period statistics, evaluation of your configured success criteria, personal review and user-selected record sharing, not sale, advertising or credit decisions. The app is not for medical diagnosis or treatment. You can revoke individual data permissions in Health Connect settings."
+        "Health data supports activity records, period statistics, evaluation of your configured success criteria, personal review and user-selected record sharing, not sale, advertising or credit decisions. The app is not for medical diagnosis or treatment. You can revoke individual data permissions in Health Connect settings.",
+        "On iOS, we read steps, walking and running distance, speed, heart rate, and active and resting energy from HealthKit with your permission to produce records and statistics for the missions you choose. Imported values and the record cards and summaries that contain them stay in private account records. They are excluded from social feeds and advertising. You can revoke access in the iOS Health app and delete imported records from MotiDoti."
       ],
       "bullets": []
     },
@@ -55,7 +56,7 @@
       "title": "5. Photos, videos and other permissions",
       "paragraphs": [],
       "bullets": [
-        "Selected videos are copied into app-private storage. Trimming and record overlays are processed on the device. Original attachments and edit settings are stored privately in your account. Publishing or external sharing sends only the media and record content you select; gallery originals are not modified.",
+        "Selected videos are copied into app-private storage. Trimming and record overlays are processed on the device. App-owned attachments and edit settings are stored privately in your account. Publishing or external sharing sends only the media and record content you select; gallery originals are not modified. Newly attached videos may be optimized on the device to save space. The complete timeline is retained for re-editing, but the app copy and backups may have lower quality than the album original. Existing feed videos and album originals are not changed.",
         "Photos taken by MotiDoti, including enabled automatic capture, are also copied to Pictures/모티도티 after the record is saved. Imported album photos are not duplicated into the gallery. App copies and edit information are stored privately in the account.",
         "Notifications, vibration and permitted exact alarms support mission reminders and ongoing activity controls. Active measurements and audio may continue through a foreground service while the screen is off. The current app does not use full-screen alarm permission.",
         "Camera and motion permissions support selected captures and step measurements. NFC reads only a tag linked by you to open a mission. Optional Do Not Disturb access adjusts that mode during your activity. You can revoke these permissions in Android settings."
@@ -64,8 +65,7 @@
     {
       "title": "6. Bundled official missions and update connections",
       "paragraphs": [
-        "The public mission catalog, default settings and illustrations are bundled with the app. Opening the catalog or selecting its images does not contact a server. New official missions arrive in app updates. Catalog browsing does not send your missions, activity records, photos, health readings or account tokens to an external server.",
-        "This development build checks the dedicated MotiDoti Next update server over HTTPS. APK files are downloaded only when you choose to update, verified against their hash, app identity and installed signing certificate, and installed after Android confirmation. Requests involve normal connection information such as IP address and request time, not private records or account credentials. The bundled official mission catalog remains available offline."
+        "The public mission catalog, default settings and illustrations are bundled with the app. Opening the catalog or selecting its images does not contact a server. New official missions arrive in app updates. Catalog browsing does not send your missions, activity records, photos, health readings or account tokens to an external server."
       ],
       "bullets": []
     },
@@ -81,7 +81,7 @@
     {
       "title": "Private records and external sharing",
       "paragraphs": [
-        "Your missions and private records are stored in your account. They stay private until you publish them.",
+        "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
         "When you choose external sharing or export, data is sent to the app or destination you select. GPX may include precise coordinates and times even when the map background is hidden. Check recipients and sharing scope; shared copies cannot be recalled."
       ],
       "bullets": []
@@ -89,8 +89,8 @@
     {
       "title": "Account storage and retention",
       "paragraphs": [
-        "Your missions and private records are stored in your account. They stay private until you publish them.",
-        "Request deletion in Settings or on the account deletion website. Access and public posts stop immediately. Signing in within 30 days cancels the request. After 30 days the account, records, posts, comments, cheers, conversations and attachments are deleted. Phone gallery originals are unaffected.",
+        "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
+        "You can request deletion through Settings or the website. On the website, verify your identity with your password or the email address linked to your account. Account access and post visibility stop on request. Signing in within 30 days cancels the request. After the grace period, the service deletes account records and separately removes stored attachments. Database backups expire on their backup schedule. Report or audit records may be retained where necessary. Gallery originals are unaffected.",
         "Removing the app or clearing its device data does not delete your account or server records. Use account deletion to remove account data. Gallery originals, Health Connect originals and copies already shared externally must be managed at their respective locations. Device copies do not use Android automatic backup."
       ],
       "bullets": []
@@ -107,6 +107,7 @@
     {
       "title": "11. External services and information you send in inquiries",
       "paragraphs": [
+        "Account records and attachment metadata are stored in AWS RDS in Seoul. Uploaded files are stored in private AWS S3 storage. Amazon SES sends verification and account recovery emails from moti-auth@opensky.co.kr.",
         "Maps use OpenStreetMap and Amazon terrain tiles. Optional health permissions use Android services. HTTPS requests to the account server include IP addresses and request times.",
         "This policy is published on GitHub Pages, where GitHub may process IP addresses and normal connection information. The same text is bundled in the app and can be read offline. The current MotiDoti app does not include advertising or behavioral analytics SDKs."
       ],
@@ -123,8 +124,8 @@
       "title": "13. Operator and privacy contact",
       "paragraphs": [
         "Operator: opensky",
-        "Privacy contact email: eonseok.yoon@opensky.co.kr",
-        "Service: MotiDoti · Android package: com.dotimoti.app.next"
+        "Privacy contact email: moti-support@opensky.co.kr",
+        "Service: MotiDoti · Android package: com.opensky.motidoti"
       ],
       "bullets": []
     },
@@ -143,9 +144,11 @@
       "paragraphs": [
         "ID · Account registration and recovery use your ID, password, display name and verified email. Passwords are hashed on the server. Verification codes expire; changing your password signs out all devices.",
         "The server returns your account profile and session credentials. The access token stays in memory. Only an encrypted refresh credential and profile are saved in app-private storage excluded from Android backup and exported record backups. Passwords are not saved. Saved credentials are bound to their server.",
-        "Your missions and private records are stored in your account. They stay private until you publish them.",
-        "Request deletion in Settings or on the account deletion website. Access and public posts stop immediately. Signing in within 30 days cancels the request. After 30 days the account, records, posts, comments, cheers, conversations and attachments are deleted. Phone gallery originals are unaffected.",
-        "When you choose Google sign-in, Google provides your unique account identifier, email and display name. We use them to sign in or link your account. We never receive or store your Google password."
+        "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
+        "You can request deletion through Settings or the website. On the website, verify your identity with your password or the email address linked to your account. Account access and post visibility stop on request. Signing in within 30 days cancels the request. After the grace period, the service deletes account records and separately removes stored attachments. Database backups expire on their backup schedule. Report or audit records may be retained where necessary. Gallery originals are unaffected.",
+        "When you choose Google sign-in, Google provides your unique account identifier, email and display name. We use them to sign in or link your account. We never receive or store your Google password.",
+        "When you choose Sign in with Apple on iOS, we use the account identifier and the email address verified by Apple for sign-in, account linking and account recovery. If you choose Hide My Email, we receive a relay address. We store the Apple refresh token encrypted on our server so we can revoke the connection.",
+        "When you request deletion of an account linked to Apple, we also request revocation of its Apple sign-in token. You can manage the original health data in the Health app."
       ],
       "bullets": []
     },
@@ -153,11 +156,12 @@
       "title": "16. Optional SNS sharing",
       "paragraphs": [
         "Selected photos, edited videos, record cards and text are uploaded when you publish. Mission posts also share the goal, measurement settings and routine configuration so others can add the mission. Raw GPS, health samples and original performance records are not uploaded.",
-        "Ordinary posts follow your account audience: public or approved followers. SNS break can hide ordinary posts and pause comments without deleting history. Campaign proof stays public with comments enabled.",
+        "Choose a visibility for each post: public, approved followers, or private. You can change it when editing. An SNS break hides your posts from others. Returning restores each post's visibility and comment settings.",
+        "Public is the default when composing a post. Private posts are visible only to you. During an SNS break you can still interact with other people's posts.",
         "Previously restricted posts are not made public in bulk.",
-        "Audience changes apply to past and future ordinary posts. Archiving hides a post and its private feed while preserving read-only reactions. Unpublishing removes reactions and restores a private feed. Downloaded or shared copies cannot be recalled.",
+        "Archived posts and reactions are available to you in read-only mode. A private feed is visible to you. Copies downloaded or shared outside MotiDoti cannot be recalled.",
         "An account-scoped device copy retries interrupted publications without duplicates. Signing out isolates each account. Deleting a post keeps its private original; account deletion removes personal originals after the grace period.",
-        "Private feeds and SNS posts are edited separately. You choose whether edits copy to a linked version. Original measurements stay unchanged. Adding a shared mission creates your independent mission."
+        "Choose which management data, measured values, count data and routine entries to include in a post. You can change a post's audience in its editor. Editing a post leaves the original measurements intact."
       ],
       "bullets": []
     },
