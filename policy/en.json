@@ -106,8 +106,9 @@
     "title": "11. External services and information you send in inquiries",
     "paragraphs": [
       "Maps use OpenStreetMap; terrain tiles use elevation-tiles-prod hosted on Amazon S3. Optional system backup and health-data permission management use Google/Android services. Direct-distribution APK update checks and downloads contact the distribution operator's servers. Services may process connection information when handling requests, under their own retention and privacy policies.",
-      "This public policy page is hosted on GitHub Pages, which may process visitor connection information such as IP addresses. The in-app policy can be read without loading this website.",
-      "If you contact us by email, your address and message are used to answer and resolve the inquiry. Avoid attaching unnecessary sensitive records or health data. You can use the same contact to request access to or deletion of inquiry information."
+      "The public policy is available on the company website and at the legacy GitHub Pages address. The hosting service may process connection information such as IP addresses. The in-app notice can be read without loading a webpage.",
+      "If you contact us by email, your address and message are used to answer and resolve the inquiry. Avoid attaching unnecessary sensitive records or health data. You can use the same contact to request access to or deletion of inquiry information.",
+      "We retain your email address and the contents of your inquiry to respond and handle necessary follow-up. We delete them when they are no longer needed unless retention is legally required. You can request access or deletion using the contact below."
     ],
     "bullets": []
   },
@@ -122,7 +123,7 @@
     "title": "13. Operator and privacy contact",
     "paragraphs": [
       "Operator: opensky",
-      "Privacy contact email: eonseok.yoon@opensky.co.kr",
+      "Privacy contact email: moti-support@opensky.co.kr",
       "Service: MotiDoit · Android package: com.doti.doit"
     ],
     "bullets": []
@@ -147,6 +148,15 @@
       "Manage applicable choices in Google's consent form. When Google requires a privacy entry point, reopen it through Ad privacy choices in Settings. Missions remain usable when consent fails or ad requests are not allowed.",
       "Resetting app data does not automatically delete data processed by Google. Manage the advertising ID in Android's ad settings, and see Google's privacy policy for its data controls and retention.",
       "Google privacy policy: https://policies.google.com/privacy · SDK disclosure: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+    ],
+    "bullets": []
+  },
+  {
+    "title": "16. Apple Health data and backups on iPhone",
+    "paragraphs": [
+      "With separate permission, MotiDoit for iPhone can read steps, walking and running distance, heart rate, active and resting energy, and supported running and cycling speeds from Apple Health. Authorized values are used for mission records, goal evaluation, and personal statistics. The app does not write to Apple Health, delete its original records, sync these values to company servers, or use them for ads.",
+      "Activity records and feed entries containing Apple Health data stay on the device and are excluded from external sharing and exported ZIP backups. Sharing the corresponding activity history includes only the mission name and date. App copies and automatic pre-restore backups are excluded from iCloud system backups. Other exported records are copied to the file location you select.",
+      "You can revoke MotiDoit's read access in the Health app. Revoking access leaves previously stored app copies in place. Delete the corresponding records or reset app data to remove them. Manage previously exported files and Apple Health originals separately where they are stored."
     ],
     "bullets": []
   }

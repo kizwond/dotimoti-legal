@@ -87,7 +87,8 @@
   {
     "title": "11. Dịch vụ ngoài và thông tin hỏi đáp",
     "paragraphs": [
-      "Bản đồ dùng OpenStreetMap, ô địa hình dùng elevation-tiles-prod trên Amazon S3. Sao lưu hệ thống và quyền sức khỏe tùy chọn dùng Google/Android. Việc kiểm tra và tải bản cập nhật của APK phân phối trực tiếp kết nối với máy chủ của bên phân phối. Mỗi dịch vụ có thể xử lý thông tin kết nối theo chính sách lưu giữ và riêng tư riêng. Trang chính sách công khai nằm trên GitHub Pages, có thể xử lý IP và kết nối; chính sách trong ứng dụng đọc được mà không tải trang đó. Email và nội dung bạn gửi được dùng để trả lời, giải quyết vấn đề. Không đính kèm dữ liệu nhạy cảm hay sức khỏe không cần thiết. Có thể yêu cầu xử lý, xem hoặc xóa thông tin hỏi đáp qua cùng địa chỉ."
+      "Có thể đọc chính sách công khai trên trang web công ty và tại địa chỉ GitHub Pages cũ. Dịch vụ lưu trữ có thể xử lý thông tin kết nối như địa chỉ IP. Có thể đọc thông báo trong ứng dụng mà không cần tải trang web.",
+      "Chúng tôi giữ địa chỉ email và nội dung yêu cầu để trả lời và xử lý việc cần theo dõi. Chúng tôi xóa chúng khi mục đích xử lý kết thúc, trừ khi pháp luật yêu cầu lưu giữ. Bạn có thể yêu cầu truy cập hoặc xóa qua địa chỉ liên hệ bên dưới."
     ],
     "bullets": []
   },
@@ -102,7 +103,7 @@
     "title": "13. Đơn vị vận hành và liên hệ",
     "paragraphs": [
       "Đơn vị vận hành: opensky",
-      "Email riêng tư: eonseok.yoon@opensky.co.kr",
+      "Email riêng tư: moti-support@opensky.co.kr",
       "Dịch vụ: MotiDoit · Gói Android: com.doti.doit"
     ],
     "bullets": []
@@ -124,6 +125,15 @@
       "Quản lý lựa chọn phù hợp trong biểu mẫu đồng ý của Google. Khi Google yêu cầu lối vào để thay đổi lựa chọn, hãy mở lại qua «Quyền riêng tư quảng cáo» trong Cài đặt. Bạn vẫn dùng được nhiệm vụ khi biểu mẫu đồng ý gặp lỗi hoặc không được phép yêu cầu quảng cáo.",
       "Đặt lại dữ liệu ứng dụng không tự động xóa dữ liệu quảng cáo do Google xử lý. Bạn có thể quản lý mã quảng cáo trong phần cài đặt quảng cáo của Android; hãy xem Chính sách quyền riêng tư của Google về cách quản lý và lưu giữ dữ liệu.",
       "Chính sách quyền riêng tư của Google: https://policies.google.com/privacy · Thông tin dữ liệu SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+    ],
+    "bullets": []
+  },
+  {
+    "title": "16. Dữ liệu Sức khỏe Apple và bản sao lưu trên iPhone",
+    "paragraphs": [
+      "Khi được cấp quyền riêng, MotiDoit trên iPhone có thể đọc số bước, quãng đường đi bộ và chạy, nhịp tim, năng lượng hoạt động và nghỉ ngơi, cùng tốc độ chạy và đạp xe được hỗ trợ trong ứng dụng Sức khỏe của Apple. Dữ liệu được phép dùng để ghi nhiệm vụ, đánh giá mục tiêu và thống kê cá nhân. Ứng dụng không ghi vào Sức khỏe, xóa dữ liệu gốc, đồng bộ các giá trị lên máy chủ công ty hay dùng cho quảng cáo.",
+      "Bản ghi và bài đăng chứa dữ liệu Sức khỏe Apple được giữ trên thiết bị và không có trong nội dung chia sẻ ra ngoài hay tệp ZIP xuất ra. Khi chia sẻ lịch sử tương ứng, chỉ tên nhiệm vụ và ngày được đưa vào. Bản sao trong ứng dụng và bản sao tự động trước khi khôi phục không nằm trong bản sao lưu hệ thống iCloud. Các bản ghi khác được sao chép đến vị trí tệp do bạn chọn.",
+      "Bạn có thể thu hồi quyền đọc của MotiDoit trong ứng dụng Sức khỏe. Việc thu hồi không xóa bản sao hiện có. Hãy xóa bản ghi tương ứng hoặc đặt lại dữ liệu ứng dụng để loại bỏ chúng. Quản lý tệp đã xuất và dữ liệu gốc của Apple tại nơi lưu trữ tương ứng."
     ],
     "bullets": []
   }

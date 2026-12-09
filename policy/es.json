@@ -87,7 +87,8 @@
   {
     "title": "11. Servicios externos y consultas",
     "paragraphs": [
-      "Los mapas usan OpenStreetMap; las teselas de terreno, elevation-tiles-prod alojado en Amazon S3. La copia opcional del sistema y los permisos de salud usan servicios Google/Android. Las comprobaciones y descargas de actualizaciones de los APK de distribución directa conectan con los servidores del operador de distribución. Cada proveedor puede tratar conexiones conforme a sus políticas de conservación y privacidad. La política pública se aloja en GitHub Pages, que puede tratar IP y conexiones. La política interna se lee sin cargar esa web. Si escribe por correo, la dirección y el mensaje se usan para responder y resolver la consulta. No adjunte información sensible o de salud innecesaria. El mismo contacto recibe solicitudes sobre tratamiento, acceso o eliminación de consultas."
+      "La política pública está disponible en el sitio de la empresa y en la dirección anterior de GitHub Pages. El servicio de alojamiento puede tratar datos de conexión como la dirección IP. El aviso de la app puede leerse sin cargar una página web.",
+      "Conservamos el correo y el contenido de la consulta para responder y realizar el seguimiento necesario. Los borramos al cumplirse esa finalidad, salvo que exista una obligación legal de conservarlos. Puedes solicitar el acceso o su eliminación en el contacto indicado abajo."
     ],
     "bullets": []
   },
@@ -102,7 +103,7 @@
     "title": "13. Operador y contacto de privacidad",
     "paragraphs": [
       "Operador: opensky",
-      "Correo de privacidad: eonseok.yoon@opensky.co.kr",
+      "Correo de privacidad: moti-support@opensky.co.kr",
       "Servicio: MotiDoit · Paquete Android: com.doti.doit"
     ],
     "bullets": []
@@ -124,6 +125,15 @@
       "Gestione las opciones aplicables en el formulario de consentimiento de Google. Cuando Google exija un acceso para cambiar sus preferencias, podrá abrirlo desde «Privacidad de anuncios» en Ajustes. Las misiones siguen disponibles si falla el consentimiento o no se permiten solicitudes de anuncios.",
       "Restablecer los datos de la aplicación no elimina automáticamente los datos publicitarios tratados por Google. Gestione el ID publicitario en los ajustes de anuncios de Android y consulte la Política de privacidad de Google sobre el control y la conservación de sus datos.",
       "Política de privacidad de Google: https://policies.google.com/privacy · Información sobre datos del SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+    ],
+    "bullets": []
+  },
+  {
+    "title": "16. Datos de Salud de Apple y copias de seguridad en iPhone",
+    "paragraphs": [
+      "Con permiso independiente, MotiDoit para iPhone puede leer los pasos, la distancia al caminar o correr, la frecuencia cardíaca, la energía activa y en reposo y las velocidades compatibles de carrera y ciclismo guardadas en Salud de Apple. Los valores autorizados se usan en registros de misiones, evaluación de objetivos y estadísticas personales. La app no escribe ni borra datos originales en Salud, no sincroniza esos valores con servidores de la empresa ni los usa para publicidad.",
+      "Los registros y las publicaciones con datos de Salud de Apple se quedan en el dispositivo y se excluyen del uso compartido externo y de los ZIP exportados. Al compartir el historial correspondiente se incluyen solo el nombre de la misión y la fecha. Las copias de la app y las copias automáticas previas a la restauración se excluyen de las copias del sistema en iCloud. Otros registros exportados se copian en la ubicación que elijas.",
+      "Puedes retirar el permiso de lectura de MotiDoit en la app Salud. Las copias ya guardadas se mantienen hasta que borres los registros correspondientes o restablezcas los datos de la app. Gestiona los archivos ya exportados y los datos originales en sus respectivas ubicaciones."
     ],
     "bullets": []
   }

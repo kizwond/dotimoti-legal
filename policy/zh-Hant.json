@@ -87,7 +87,8 @@
   {
     "title": "11. 外部服務與諮詢資訊",
     "paragraphs": [
-      "地圖使用OpenStreetMap，地形瓦片使用Amazon S3託管的elevation-tiles-prod，可選系統備份和健康許可權管理使用Google／Android服務。直接發布APK的更新檢查與下載會連線至發布營運伺服器。各服務可在處理請求時處理連線資訊，並適用各自的保留及隱私政策。公開政策網頁由GitHub Pages提供，GitHub可能處理IP等訪問資訊。應用程式內政策無需載入網頁即可閱讀。郵件諮詢的地址和內容用於答覆及解決問題，請勿附加不必要的敏感記錄或健康資料。可透過同一聯絡地址提出諮詢資訊處理、查閱或刪除請求。"
+      "公開政策可在公司網站及原 GitHub Pages 網址查看。託管服務可能處理 IP 位址等連線資訊。App 內說明無須載入網頁即可閱讀。",
+      "我們保留您的電子郵件地址和詢問內容，以便回覆及進行必要的後續處理。除法令規定須保留的情形外，處理目的完成後會刪除。您可使用下方聯絡方式要求查閱或刪除。"
     ],
     "bullets": []
   },
@@ -102,7 +103,7 @@
     "title": "13. 運營者與隱私聯絡",
     "paragraphs": [
       "運營者：opensky",
-      "隱私聯絡郵箱：eonseok.yoon@opensky.co.kr",
+      "隱私聯絡郵箱：moti-support@opensky.co.kr",
       "服務：MotiDoit · Android套件名稱：com.doti.doit"
     ],
     "bullets": []
@@ -124,6 +125,15 @@
       "在Google同意畫面管理適用的隱私選擇。Google要求提供重新選擇入口時，可在設定的「廣告隱私設定」中重新開啟。同意畫面出錯或不允許請求廣告時，仍可使用任務功能。",
       "重設應用程式資料不會自動刪除Google處理的廣告資料。您可以在Android廣告設定中管理廣告ID；有關Google的資料管理及保留方式，請參閱其隱私權政策。",
       "Google隱私權政策：https://policies.google.com/privacy · SDK資料說明：https://developers.google.com/admob/android/privacy/play-data-disclosure"
+    ],
+    "bullets": []
+  },
+  {
+    "title": "16. iPhone 上的 Apple 健康資料與備份",
+    "paragraphs": [
+      "個別授權後，iPhone 版可讀取 Apple 健康中儲存的步數、步行與跑步距離、心率、活動與靜息能量，以及支援的跑步與單車速度。授權資料用於任務紀錄、目標統計及個人統計。App 不會寫入 Apple 健康或刪除原始紀錄，也不會將這些數值同步至公司伺服器或用於廣告。",
+      "包含 Apple 健康資料的活動紀錄和動態會保存在裝置上，不會用於外部分享，也不會包含在匯出的 ZIP 備份中。分享對應的活動紀錄時只會包含任務名稱和日期。App 副本與還原前自動備份不包含在 iCloud 系統備份中。其他匯出的紀錄會複製至您選擇的檔案位置。",
+      "您可在健康 App 中撤銷 MotiDoit 的讀取權限。撤銷後 App 內的既有副本仍會保留，可透過刪除相關紀錄或重置 App 資料清除。已匯出的檔案和 Apple 健康原始資料需在各自的儲存位置另行管理。"
     ],
     "bullets": []
   }
