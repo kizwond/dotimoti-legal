@@ -147,7 +147,8 @@
       "Your mission titles, notes, photos, videos, GPS routes and Health Connect data are not sent to advertising SDKs for ad targeting. SDK processing is separate from your locally stored activity records.",
       "Manage applicable choices in Google's consent form. When Google requires a privacy entry point, reopen it through Ad privacy choices in Settings. Missions remain usable when consent fails or ad requests are not allowed.",
       "Resetting app data does not automatically delete data processed by Google. Manage the advertising ID in Android's ad settings, and see Google's privacy policy for its data controls and retention.",
-      "Google privacy policy: https://policies.google.com/privacy · SDK disclosure: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+      "Google privacy policy: https://policies.google.com/privacy · SDK disclosure: https://developers.google.com/admob/android/privacy/play-data-disclosure",
+      "The iPhone version uses the same Google AdMob and UMP SDKs. It does not request App Tracking Transparency (ATT) permission, so the advertising identifier (IDFA) is not used, and Apple Health data is not sent to advertising SDKs. iOS SDK disclosure: https://developers.google.com/admob/ios/privacy/data-disclosure"
     ],
     "bullets": []
   },

@@ -124,7 +124,8 @@
       "Los nombres de sus misiones, notas, fotos, vídeos, rutas GPS y datos de Health Connect no se envían a los SDK publicitarios para segmentar anuncios. El tratamiento del SDK es independiente de los registros de actividad guardados en el dispositivo.",
       "Gestione las opciones aplicables en el formulario de consentimiento de Google. Cuando Google exija un acceso para cambiar sus preferencias, podrá abrirlo desde «Privacidad de anuncios» en Ajustes. Las misiones siguen disponibles si falla el consentimiento o no se permiten solicitudes de anuncios.",
       "Restablecer los datos de la aplicación no elimina automáticamente los datos publicitarios tratados por Google. Gestione el ID publicitario en los ajustes de anuncios de Android y consulte la Política de privacidad de Google sobre el control y la conservación de sus datos.",
-      "Política de privacidad de Google: https://policies.google.com/privacy · Información sobre datos del SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+      "Política de privacidad de Google: https://policies.google.com/privacy · Información sobre datos del SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure",
+      "La versión para iPhone usa los mismos SDK de Google AdMob y UMP. No solicita el permiso de Transparencia en el seguimiento de apps (ATT), por lo que no usa el identificador de publicidad (IDFA), y no envía datos de Salud de Apple a los SDK de anuncios. Información de datos del SDK para iOS: https://developers.google.com/admob/ios/privacy/data-disclosure"
     ],
     "bullets": []
   },

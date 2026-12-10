@@ -124,7 +124,8 @@
       "端末に保存したミッション名・メモ・写真・動画・GPS経路・Health Connectデータは、広告のターゲティングのために広告SDKへ送信しません。広告SDKによる処理は、端末内の活動記録の保存とは別です。",
       "必要なプライバシーの選択はGoogleの同意画面で管理します。Googleが再選択用の入口を必要とする場合、設定の「広告のプライバシー設定」から開き直せます。同意画面でエラーが起きたり広告リクエストが許可されなかったりしても、ミッションは引き続き利用できます。",
       "アプリのデータを初期化しても、Googleが処理した広告データは自動的には削除されません。広告IDはAndroidの広告設定で管理できます。Googleによるデータの管理や保存については、同社のプライバシーポリシーをご確認ください。",
-      "Googleプライバシーポリシー：https://policies.google.com/privacy · SDKデータの説明：https://developers.google.com/admob/android/privacy/play-data-disclosure"
+      "Googleプライバシーポリシー：https://policies.google.com/privacy · SDKデータの説明：https://developers.google.com/admob/android/privacy/play-data-disclosure",
+      "iPhone版も同じGoogle AdMob・UMP SDKを使用します。iPhone版はApp Tracking Transparency（ATT）の許可を求めないため広告識別子（IDFA）を使用せず、Appleヘルスケアのデータを広告SDKに送信しません。iOS向け広告データの説明：https://developers.google.com/admob/ios/privacy/data-disclosure"
     ],
     "bullets": []
   },

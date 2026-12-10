@@ -22,13 +22,13 @@ LANGUAGES = [
 ]
 LANGUAGE_LABELS = {'ko':'언어','en':'Language','ja':'言語','zh-Hans':'语言','zh-Hant':'語言','es':'Idioma','vi':'Ngôn ngữ'}
 NOTICES = {
-    'ko': '광고 안내는 광고가 포함된 Android 버전에 적용됩니다. iPhone의 Apple 건강 데이터는 제16절에서 안내합니다.',
-    'en': 'The advertising notice applies to Android versions that contain ads. See section 16 for Apple Health data on iPhone.',
-    'ja': '広告の説明は広告付きのAndroid版に適用されます。iPhoneのヘルスケアデータについては第16節をご覧ください。',
-    'zh-Hans': '广告说明适用于含广告的 Android 版本。iPhone 上的 Apple 健康数据请参阅第16节。',
-    'zh-Hant': '廣告說明適用於含廣告的 Android 版本。iPhone 的 Apple 健康資料請參閱第16節。',
-    'es': 'El aviso publicitario se aplica a las versiones de Android con anuncios. Consulta el apartado 16 para los datos de Salud de Apple en iPhone.',
-    'vi': 'Thông báo quảng cáo áp dụng cho các phiên bản Android có quảng cáo. Xem mục 16 về dữ liệu Sức khỏe Apple trên iPhone.',
+    'ko': '광고 안내는 광고가 포함된 Android·iPhone 버전에 적용됩니다. iPhone의 Apple 건강 데이터는 제16절에서 안내합니다.',
+    'en': 'The advertising notice applies to Android and iPhone versions that contain ads. See section 16 for Apple Health data on iPhone.',
+    'ja': '広告の説明は広告付きのAndroid版・iPhone版に適用されます。iPhoneのヘルスケアデータについては第16節をご覧ください。',
+    'zh-Hans': '广告说明适用于含广告的 Android 和 iPhone 版本。iPhone 上的 Apple 健康数据请参阅第16节。',
+    'zh-Hant': '廣告說明適用於含廣告的 Android 和 iPhone 版本。iPhone 的 Apple 健康資料請參閱第16節。',
+    'es': 'El aviso publicitario se aplica a las versiones de Android y iPhone con anuncios. Consulta el apartado 16 para los datos de Salud de Apple en iPhone.',
+    'vi': 'Thông báo quảng cáo áp dụng cho các phiên bản Android và iPhone có quảng cáo. Xem mục 16 về dữ liệu Sức khỏe Apple trên iPhone.',
 }
 CLARIFICATIONS = {
     'ko': '설명 보완: 2026년 12월 10일',

@@ -124,7 +124,8 @@
       "不會將您的任務名稱、筆記、照片、影片、GPS路線或Health Connect資料傳送給廣告SDK用於廣告定向。SDK的資料處理與裝置內儲存的活動記錄相互獨立。",
       "在Google同意畫面管理適用的隱私選擇。Google要求提供重新選擇入口時，可在設定的「廣告隱私設定」中重新開啟。同意畫面出錯或不允許請求廣告時，仍可使用任務功能。",
       "重設應用程式資料不會自動刪除Google處理的廣告資料。您可以在Android廣告設定中管理廣告ID；有關Google的資料管理及保留方式，請參閱其隱私權政策。",
-      "Google隱私權政策：https://policies.google.com/privacy · SDK資料說明：https://developers.google.com/admob/android/privacy/play-data-disclosure"
+      "Google隱私權政策：https://policies.google.com/privacy · SDK資料說明：https://developers.google.com/admob/android/privacy/play-data-disclosure",
+      "iPhone 版本同樣使用 Google AdMob 和 UMP SDK。iPhone 版本不會請求 App 追蹤透明度（ATT）權限，因此不使用廣告識別碼（IDFA），也不會將 Apple 健康資料傳送給廣告 SDK。iOS 廣告資料說明：https://developers.google.com/admob/ios/privacy/data-disclosure"
     ],
     "bullets": []
   },

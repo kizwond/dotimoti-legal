@@ -124,7 +124,8 @@
       "Tên nhiệm vụ, ghi chú, ảnh, video, lộ trình GPS và dữ liệu Health Connect của bạn không được gửi cho SDK quảng cáo để nhắm mục tiêu quảng cáo. Việc xử lý của SDK tách biệt với các bản ghi hoạt động lưu trên thiết bị.",
       "Quản lý lựa chọn phù hợp trong biểu mẫu đồng ý của Google. Khi Google yêu cầu lối vào để thay đổi lựa chọn, hãy mở lại qua «Quyền riêng tư quảng cáo» trong Cài đặt. Bạn vẫn dùng được nhiệm vụ khi biểu mẫu đồng ý gặp lỗi hoặc không được phép yêu cầu quảng cáo.",
       "Đặt lại dữ liệu ứng dụng không tự động xóa dữ liệu quảng cáo do Google xử lý. Bạn có thể quản lý mã quảng cáo trong phần cài đặt quảng cáo của Android; hãy xem Chính sách quyền riêng tư của Google về cách quản lý và lưu giữ dữ liệu.",
-      "Chính sách quyền riêng tư của Google: https://policies.google.com/privacy · Thông tin dữ liệu SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure"
+      "Chính sách quyền riêng tư của Google: https://policies.google.com/privacy · Thông tin dữ liệu SDK: https://developers.google.com/admob/android/privacy/play-data-disclosure",
+      "Phiên bản iPhone cũng dùng Google AdMob và UMP SDK. Phiên bản iPhone không yêu cầu quyền Minh bạch theo dõi ứng dụng (ATT) nên không dùng mã nhận dạng quảng cáo (IDFA), và không gửi dữ liệu Sức khỏe Apple đến SDK quảng cáo. Thông tin dữ liệu SDK cho iOS: https://developers.google.com/admob/ios/privacy/data-disclosure"
     ],
     "bullets": []
   },
