@@ -9,7 +9,8 @@
 2026-11-19부터 같은 GitHub Pages 사이트에서 앱별 방침을 제공합니다.
 
 - 도티두잇: https://kizwond.github.io/dotimoti-legal/dotidoit/privacy/
-- 도티모티: https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/
+- 모티도티 공식 주소: https://opensky.co.kr/motidoti/privacy/
+- 모티도티 기존 주소: https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/
 
 상단 앱 전환은 별도 주소로 이동하며 JavaScript를 요구하지 않습니다. Play Console에는 앱에 해당하는 직접 주소를 사용합니다. 앱별 본문을 분리하며 기존 주소/앵커와 보관본을 유지합니다.
 
@@ -21,6 +22,14 @@
 python3 scripts/build_privacy.py
 python3 scripts/build_moti_privacy.py
 python3 scripts/check_moti_privacy.py
+```
+
+회사 홈페이지의 정적 빌드 후 같은 원본으로 공식 주소의 페이지를 생성합니다.
+GitHub Pages 경로에서는 기존 앱과 공유 링크를 위해 동일한 본문을 계속 제공합니다.
+
+```sh
+python3 scripts/build_moti_privacy.py --company-site-root ../opensky_homepage/out
+python3 scripts/build_moti_privacy.py --company-site-root ../opensky_homepage/out --check
 ```
 
 모티의 계정 비공개 저장은 SNS 공개와 다릅니다. 공통 HTML 탐색만 공유하며 두잇 광고 방침을 모티에 적용하지 않습니다. 모티는 현재 광고 OFF 프리뷰이며 정식 Play 식별자/서명/최종 빌드와 Console 신고는 별도 출시 단계입니다.

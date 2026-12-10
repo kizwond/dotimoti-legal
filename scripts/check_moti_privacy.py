@@ -2,8 +2,8 @@
 """Compare public article text to runtime exports and verify direct, app-specific language links."""
 import json
 from html.parser import HTMLParser
-from build_privacy import ROOT,LANGUAGES,render as render_doit
-from build_moti_privacy import render as render_moti,BASE
+from build_privacy import ROOT,LANGUAGES,LEGACY_BASE as DOIT_LEGACY_BASE,render as render_doit
+from build_moti_privacy import render as render_moti,BASE,COMPANY_BASE
 
 class Articles(HTMLParser):
     def __init__(self):super().__init__();self.current=None;self.section=None;self.capture=None;self.parts=[];self.articles={};self.links=[]
@@ -34,11 +34,12 @@ for language in LANGUAGES:
             source=json.loads((ROOT/'policy/dotimoti'/f'{code}.json').read_text())
             assert raw==render_moti(language,source)
             assert parser.articles[code]==source['sections'],(code,'Moti text drift')
-            assert source['publicUrl']==BASE+path and isinstance(source['versionCode'], int) and source['versionCode'] > 0
+            assert source['publicUrl'] in (BASE+path, COMPANY_BASE+path)
+            assert isinstance(source['versionCode'], int) and source['versionCode'] > 0
             assert not any('ZIP' in s for s in source['sections'][8]['paragraphs'])
             assert source['deletionUrl'] in [a.get('href') for a in parser.links]
         else:
-            assert raw==render_doit(language,sources)
+            assert raw==render_doit(language,sources,DOIT_LEGACY_BASE)
             assert parser.articles[code]==sources[code],(code,'Doit policy changed')
             if code=='ko':assert parser.articles['en']==sources['en']
         for target in ['dotidoit','dotimoti']:
