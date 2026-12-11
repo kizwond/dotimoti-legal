@@ -23,6 +23,18 @@ python3 scripts/build_moti_privacy.py
 python3 scripts/check_moti_privacy.py
 ```
 
+## 모티도티 이용약관
+
+원본은 `policy/dotimoti/terms/ko.json` 하나입니다. GitHub Pages, 회사 홈페이지(https://opensky.co.kr/motidoti/terms/)와 Android 앱 내장본(`doti_moti/app/src/main/assets/legal/moti_terms_ko.json`), iOS 앱 내장본(`doti_moti-ios/iosApp/moti_terms_ko.json`)을 같은 원본으로 만듭니다. 앱은 내장본을 보여 주고 그 `version`을 가입·재동의 때 서버에 보냅니다. `version`은 서버의 `currentTermsVersion`, Android `MotiTermsPublication.bundledVersion`과 같은 날짜로 유지합니다. 회사가 시행일을 확정하면 `effectiveDateConfirmed`를 `true`로 바꿉니다.
+
+```sh
+python3 scripts/build_moti_terms.py --android-asset --ios-asset
+python3 scripts/build_moti_terms.py --check --android-asset --ios-asset
+python3 scripts/build_moti_terms.py --company-site-root ../opensky_homepage/out
+python3 scripts/build_moti_terms.py --company-site-root ../opensky_homepage/out --check
+python3 scripts/build_moti_terms.py --check --require-confirmed   # 공개 전 시행일 확정 확인
+```
+
 모티의 계정 비공개 저장은 SNS 공개와 다릅니다. 공통 HTML 탐색만 공유하며 두잇 광고 방침을 모티에 적용하지 않습니다. 모티는 현재 광고 OFF 프리뷰이며 정식 Play 식별자/서명/최종 빌드와 Console 신고는 별도 출시 단계입니다.
 
 아래는 두잇 방침 운영 이력입니다. ‘두잇만 제공’ 등 과거 설명보다 위의 앱별 주소와 현재 생성 스크립트를 우선합니다.
