@@ -30,20 +30,31 @@ NOTICES = {
     'es': 'El aviso publicitario se aplica a las versiones de Android y iPhone con anuncios. Consulta el apartado 16 para los datos de Salud de Apple en iPhone.',
     'vi': 'Thông báo quảng cáo áp dụng cho các phiên bản Android và iPhone có quảng cáo. Xem mục 16 về dữ liệu Sức khỏe Apple trên iPhone.',
 }
+NFC_SCOPE = {
+    'ko': 'NFC 태그를 등록해 미션을 여는 기능은 Android 버전에서 지원합니다. 모티두잇 iOS 1.0에서는 이 기능을 제공하지 않습니다.',
+    'en': 'Registering and using NFC tags to open missions is supported on Android. MotiDoit for iOS 1.0 does not include this feature.',
+    'ja': 'NFCタグを登録してミッションを開く機能はAndroid版で利用できます。MotiDoitのiOS版1.0には、この機能はありません。',
+    'zh-Hans': 'Android 版支持注册 NFC 标签并使用标签打开任务。MotiDoit iOS 1.0 不提供此功能。',
+    'zh-Hant': 'Android 版支援註冊 NFC 標籤並使用標籤開啟任務。MotiDoit iOS 1.0 不提供此功能。',
+    'es': 'En Android puedes registrar etiquetas NFC y usarlas para abrir misiones. MotiDoit para iOS 1.0 no incluye esta función.',
+    'vi': 'Phiên bản Android hỗ trợ đăng ký và dùng thẻ NFC để mở nhiệm vụ. MotiDoit trên iOS 1.0 không có tính năng này.',
+}
 CLARIFICATIONS = {
-    'ko': '설명 보완: 2026년 12월 10일',
-    'en': 'Clarified December 10, 2026',
-    'ja': '説明補足：2026年12月10日',
-    'zh-Hans': '说明补充：2026年12月10日',
-    'zh-Hant': '說明補充：2026年12月10日',
-    'es': 'Aclarado el 10 de diciembre de 2026',
-    'vi': 'Làm rõ nội dung ngày 10 tháng 12 năm 2026',
+    'ko': '설명 보완: 2026년 12월 11일',
+    'en': 'Clarified December 11, 2026',
+    'ja': '説明補足：2026年12月11日',
+    'zh-Hans': '说明补充：2026年12月11日',
+    'zh-Hant': '說明補充：2026年12月11日',
+    'es': 'Aclarado el 11 de diciembre de 2026',
+    'vi': 'Làm rõ nội dung ngày 11 tháng 12 năm 2026',
 }
 e = html.escape
 
-def article(code, sections, expected=16):
+def article(code, sections, expected=16, scope_note=None):
     assert len(sections) == expected, (code, f'expected {expected} sections')
     result = f'<article id="{code}" lang="{code}">'
+    if scope_note:
+        result += f'<p data-platform-scope="nfc">{e(scope_note)}</p>\n'
     for section in sections:
         result += '<section><h2>' + e(section['title']) + '</h2>'
         result += ''.join('<p>' + e(p) + '</p>' for p in section['paragraphs'])
@@ -67,10 +78,10 @@ def render(language, sources, base):
     alternates = ''.join(f'<link rel="alternate" hreflang="{c}" href="{base}{p}">' for c,p,_,_,_ in LANGUAGES)
     apps = app_navigation("dotidoit", path, base)
     wordmark_url = f'{"../" if path else "./"}{WORDMARK}?v={WORDMARK_KEY}'
-    content = article(code, sources[code])
+    content = article(code, sources[code], scope_note=NFC_SCOPE[code])
     # Preserve the historic root #ko and #en anchors used by existing installations/bookmarks.
     if code == 'ko':
-        content += '<div class="divider"><h2>English · Privacy Policy</h2></div>' + article('en', sources['en'])
+        content += '<div class="divider"><h2>English · Privacy Policy</h2></div>' + article('en', sources['en'], scope_note=NFC_SCOPE['en'])
     return f'''<!doctype html>
 <html lang="{code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MotiDoit · {e(title)}</title><link rel="canonical" href="{base}{path}">{alternates}
