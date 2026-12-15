@@ -4,12 +4,12 @@
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/vi/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Xóa tài khoản",
-  "versionCode": 192,
+  "versionCode": 145,
   "sections": [
     {
       "title": "1. Phạm vi và nguyên tắc",
       "paragraphs": [
-        "com.opensky.motidoti · MotiDoti cung cấp nhiệm vụ, bài tập và bản ghi riêng theo tài khoản cùng tính năng đăng mạng xã hội tùy chọn. Không bao gồm nhiệm vụ chung hoặc quyên góp.",
+        "com.dotimoti.app.next · MotiDoti cung cấp nhiệm vụ, bài tập và bản ghi riêng theo tài khoản cùng tính năng đăng mạng xã hội tùy chọn. Không bao gồm nhiệm vụ chung hoặc quyên góp.",
         "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
         "MotiDoti dành cho người từ đủ 18 tuổi."
       ],
@@ -24,8 +24,7 @@
         "Nhiệm vụ và bài tập: tên, mô tả, ảnh bìa, mục tiêu, hạn chót, các bước, thời lượng, số lần lặp và cài đặt thực hiện. Kết quả: thời điểm bắt đầu/kết thúc, thời gian đã qua, trạng thái hoàn thành, bộ đếm, ghi chú, ảnh và bản sao chỉnh sửa.",
         "Tùy chức năng đã bật: tọa độ và thời điểm di chuyển, lộ trình, quãng đường, tốc độ, nhịp độ, độ cao, bước chân, tầng và số lần lặp. Dữ liệu Health Connect tùy chọn gồm nhịp tim, bước chân, quãng đường, calo hoạt động và tổng calo, tốc độ, độ cao tích lũy, ứng dụng nguồn, khoảng thời gian, trạng thái và chất lượng truy vấn. Lưu tổng và số mẫu thực tế để tính trung bình theo kỳ, phân biệt với dữ liệu điện thoại.",
         "Cũng lưu giờ nhắc, mã thẻ NFC và nhiệm vụ liên kết, âm thanh, báo thức, Không làm phiền, mã cài đặt ứng dụng, nhiệm vụ và bản ghi. Các mã này không dùng làm mã quảng cáo.",
-        "Tệp đính kèm bài đăng: ảnh và video gốc, đoạn được chọn, bố cục, độ tối, tắt tiếng và cài đặt chữ, bản ghi hoặc nhãn dán.",
-        "Trên iOS, khi được bạn cho phép, chúng tôi đọc số bước, quãng đường đi bộ và chạy, tốc độ, nhịp tim, năng lượng hoạt động và năng lượng nghỉ từ HealthKit để tạo bản ghi và thống kê cho nhiệm vụ bạn chọn. Các giá trị nhập vào, thẻ bản ghi và bản tổng hợp có chứa những giá trị này được giữ trong dữ liệu riêng tư của tài khoản. Chúng không xuất hiện trên bảng tin xã hội và không dùng cho quảng cáo. Bạn có thể thu hồi quyền trong ứng dụng Sức khỏe trên iOS và xóa bản ghi đã nhập trong MotiDoti."
+        "Tệp đính kèm bài đăng: ảnh và video gốc, đoạn được chọn, bố cục, độ tối, tắt tiếng và cài đặt chữ, bản ghi hoặc nhãn dán."
       ],
       "bullets": []
     },
@@ -58,7 +57,8 @@
     {
       "title": "6. Nhiệm vụ chính thức tích hợp và cập nhật",
       "paragraphs": [
-        "Danh sách nhiệm vụ chính thức, cài đặt mặc định và hình minh họa được tích hợp trong ứng dụng. Mở danh sách hay chọn các hình này không kết nối máy chủ. Nhiệm vụ chính thức mới được thêm qua bản cập nhật ứng dụng. Việc xem danh sách không gửi nhiệm vụ riêng, kết quả, ảnh, dữ liệu sức khỏe hay mã tài khoản ra ngoài. APK phân phối trực tiếp có thể kiểm tra cập nhật và tải APK khi bạn yêu cầu; máy chủ phân phối có thể xử lý IP, thời điểm, đường dẫn yêu cầu và thông tin HTTP thông thường. Ưu tiên cục bộ không có nghĩa là không kết nối Internet."
+        "Danh sách nhiệm vụ chính thức, cài đặt mặc định và hình minh họa được tích hợp trong ứng dụng. Mở danh sách hay chọn các hình này không kết nối máy chủ. Nhiệm vụ chính thức mới được thêm qua bản cập nhật ứng dụng. Việc xem danh sách không gửi nhiệm vụ riêng, kết quả, ảnh, dữ liệu sức khỏe hay mã tài khoản ra ngoài. APK phân phối trực tiếp có thể kiểm tra cập nhật và tải APK khi bạn yêu cầu; máy chủ phân phối có thể xử lý IP, thời điểm, đường dẫn yêu cầu và thông tin HTTP thông thường. Ưu tiên cục bộ không có nghĩa là không kết nối Internet.",
+        "Bản phát triển kiểm tra máy chủ cập nhật riêng của MotiDoti Next qua HTTPS. Chỉ tải APK khi bạn chọn cập nhật, xác minh mã băm, định danh và chứng chỉ ký của ứng dụng đã cài, rồi cài sau khi Android xác nhận. Yêu cầu gồm thông tin kết nối thông thường như IP và thời gian, không gửi bản ghi riêng tư hay thông tin xác thực. Danh mục nhiệm vụ chính thức tích hợp vẫn dùng được ngoại tuyến."
       ],
       "bullets": []
     },
@@ -90,7 +90,7 @@
     {
       "title": "10. Lựa chọn và bảo mật",
       "paragraphs": [
-        "Có thể tắt đo, hỗ trợ hay tự nhập không cần thiết và thu hồi quyền trong Android/Health Connect. Thu hồi không xóa dữ liệu đã nhập; hãy xóa bản ghi nếu muốn. Vùng riêng ứng dụng và quyền hệ điều hành giới hạn truy cập; chức năng trực tuyến dùng HTTPS. Không có cách lưu hay truyền nào đảm bảo an toàn tuyệt đối. Khóa thiết bị, cập nhật hệ thống và bảo vệ tệp xuất, sao lưu là quan trọng. Không bán dữ liệu cá nhân, sức khỏe hay dùng cho quảng cáo. Nguyên tắc tương tự áp dụng cho trẻ em; người giám hộ có thể liên hệ về xử lý hoặc xóa."
+        "Bạn có thể thu hồi quyền truy cập trong Android hoặc Health Connect. Hãy xóa bản ghi khỏi tài khoản trong MotiDoti. Các tính năng trực tuyến sử dụng HTTPS. Bản ghi riêng tư và dữ liệu sức khỏe không dùng cho quảng cáo. Xem mục Quảng cáo và lựa chọn quyền riêng tư để biết dữ liệu và tùy chọn của SDK."
       ],
       "bullets": []
     },
@@ -99,7 +99,7 @@
       "paragraphs": [
         "Bản ghi tài khoản và thông tin tệp đính kèm được lưu trong AWS RDS tại Seoul. Các tệp tải lên được lưu trong AWS S3 riêng tư. Amazon SES gửi thư xác minh và khôi phục tài khoản từ moti-auth@opensky.co.kr.",
         "Bản đồ dùng OpenStreetMap và địa hình Amazon. Quyền sức khỏe tùy chọn dùng Android. Yêu cầu HTTPS chứa IP và thời điểm yêu cầu.",
-        "Có thể đọc chính sách này trên trang web OpenSky và đọc ngoại tuyến trong ứng dụng Android. Trang web nhận thông tin kết nối thông thường như địa chỉ IP. MotiDoti không sử dụng SDK quảng cáo hoặc phân tích hành vi."
+        "Có thể đọc chính sách này trên trang web OpenSky và đọc ngoại tuyến trong ứng dụng Android. Trang web nhận thông tin kết nối thông thường như địa chỉ IP."
       ],
       "bullets": []
     },
@@ -115,7 +115,7 @@
       "paragraphs": [
         "Đơn vị vận hành: OpenSky Co., Ltd.",
         "Email riêng tư: moti-support@opensky.co.kr",
-        "Dịch vụ: MotiDoti · Gói Android: com.opensky.motidoti"
+        "Dịch vụ: MotiDoti · Gói Android: com.dotimoti.app.next"
       ],
       "bullets": []
     },
@@ -137,9 +137,7 @@
         "Máy chủ trả về hồ sơ và thông tin xác thực phiên. Token truy cập chỉ ở trong bộ nhớ. Chỉ thông tin làm mới đã mã hóa và hồ sơ được lưu trong vùng riêng của ứng dụng, không nằm trong sao lưu Android hay bản sao lưu bản ghi xuất ra. Không lưu mật khẩu. Thông tin xác thực đã lưu được gắn với máy chủ tương ứng.",
         "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
         "Bạn có thể yêu cầu xóa tài khoản trong Cài đặt hoặc trên trang web. Trên web, xác minh bằng mật khẩu hoặc email đã liên kết. Khi gửi yêu cầu, quyền truy cập và hiển thị bài viết bị tạm dừng. Để hủy yêu cầu, hãy đăng nhập vào ứng dụng phiên bản mới trong vòng 30 ngày rồi chọn khôi phục tài khoản. Sau thời gian chờ, hệ thống xóa bản ghi tài khoản rồi xóa các tệp đính kèm trên máy chủ. Bản sao lưu cơ sở dữ liệu hết hạn theo lịch sao lưu. Hồ sơ báo cáo hoặc kiểm toán có thể được giữ lại khi cần. Tệp gốc trong thư viện không bị ảnh hưởng.",
-        "Khi bạn chọn đăng nhập bằng Google, Google cung cấp mã định danh tài khoản duy nhất, email và tên hiển thị. Chúng tôi dùng chúng để đăng nhập hoặc liên kết tài khoản. Chúng tôi không nhận hay lưu mật khẩu Google của bạn.",
-        "Khi bạn chọn Đăng nhập bằng Apple trên iOS, chúng tôi dùng mã định danh tài khoản và địa chỉ email được Apple xác minh để đăng nhập, liên kết tài khoản hiện có và khôi phục tài khoản. Nếu bạn chọn Ẩn email, chúng tôi nhận được địa chỉ chuyển tiếp. Mã làm mới của Apple được mã hóa trên máy chủ để có thể thu hồi liên kết.",
-        "Khi bạn yêu cầu xóa tài khoản đã liên kết với Apple, chúng tôi cũng yêu cầu thu hồi mã đăng nhập Apple. Bạn có thể quản lý dữ liệu sức khỏe gốc trong ứng dụng Sức khỏe."
+        "Khi bạn chọn đăng nhập bằng Google, Google cung cấp mã định danh tài khoản duy nhất, email và tên hiển thị. Chúng tôi dùng chúng để đăng nhập hoặc liên kết tài khoản. Chúng tôi không nhận hay lưu mật khẩu Google của bạn."
       ],
       "bullets": []
     },
@@ -183,6 +181,18 @@
       "title": "Ghi chép riêng tư của tài khoản",
       "paragraphs": [
         "Nhiệm vụ, quy trình, bản ghi hoạt động và dữ liệu sức khỏe đã tổng hợp được lưu riêng tư trong tài khoản. Bản ghi được lưu khi máy chủ xác nhận. Nếu chưa xác nhận được, nội dung đã nhập vẫn ở trên màn hình để bạn thử lại."
+      ],
+      "bullets": []
+    },
+    {
+      "title": "Quảng cáo và lựa chọn quyền riêng tư",
+      "paragraphs": [
+        "Phiên bản có quảng cáo dùng Google AdMob và SDK quản lý sự đồng ý UMP. Google có thể xử lý địa chỉ IP, vị trí gần đúng, mã nhận dạng thiết bị hoặc ứng dụng, lượt tương tác quảng cáo và ứng dụng, cùng dữ liệu chẩn đoán để phân phối, đo lường quảng cáo và ngăn gian lận. Ứng dụng yêu cầu quảng cáo không cá nhân hóa.",
+        "Bản ghi nhiệm vụ, ghi chú, ảnh, video, lộ trình GPS và dữ liệu Health Connect không được gửi tới SDK quảng cáo.",
+        "Quản lý lựa chọn phù hợp trong biểu mẫu đồng ý của Google. Khi Google yêu cầu lối vào để thay đổi lựa chọn, hãy mở lại qua «Quyền riêng tư quảng cáo» trong Cài đặt. Bạn vẫn dùng được nhiệm vụ khi biểu mẫu đồng ý gặp lỗi hoặc không được phép yêu cầu quảng cáo.",
+        "MotiDoti không yêu cầu quyền dùng mã quảng cáo Android hoặc quyền theo dõi của Apple, và không gửi dữ liệu Apple Health tới SDK quảng cáo.",
+        "Xóa tài khoản MotiDoti không tự động xóa dữ liệu quảng cáo do Google xử lý. Google trình bày cách xử lý, lưu giữ và xóa dữ liệu tại https://policies.google.com/privacy và https://policies.google.com/technologies/retention .",
+        "Công bố dữ liệu Google Mobile Ads: https://developers.google.com/admob/android/privacy/play-data-disclosure và https://developers.google.com/admob/ios/privacy/data-disclosure"
       ],
       "bullets": []
     }

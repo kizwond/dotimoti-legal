@@ -4,12 +4,12 @@
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/es/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Eliminar cuenta",
-  "versionCode": 192,
+  "versionCode": 145,
   "sections": [
     {
       "title": "1. Alcance y principios",
       "paragraphs": [
-        "com.opensky.motidoti · MotiDoti ofrece misiones, rutinas y registros privados vinculados a tu cuenta, con publicaciones opcionales en la red social. No incluye misiones conjuntas ni donaciones.",
+        "com.dotimoti.app.next · MotiDoti ofrece misiones, rutinas y registros privados vinculados a tu cuenta, con publicaciones opcionales en la red social. No incluye misiones conjuntas ni donaciones.",
         "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
         "MotiDoti está disponible para personas mayores de 18 años, incluidas las de 18 años."
       ],
@@ -24,8 +24,7 @@
         "Misiones y rutinas: nombres, descripciones, portadas, objetivos, plazos, pasos, duraciones, repeticiones y ajustes de ejecución. Registros: horas de inicio y fin, tiempo transcurrido, estado de finalización, contadores, notas, fotos y copias de edición.",
         "Según las mediciones activadas: coordenadas y horas de desplazamiento, rutas, distancia, velocidad, ritmo, altitud, pasos, pisos y repeticiones. Las importaciones opcionales de Health Connect incluyen pulso, pasos, distancia, calorías activas y totales, velocidad, desnivel positivo, aplicaciones de origen, intervalos y estado o calidad de lectura. Se conservan sumas y cantidades de muestras reales para calcular medias del período, distinguiendo las mediciones del teléfono.",
         "También se guardan horarios de recordatorios, identificadores NFC y sus misiones, sonidos, alarmas, ajustes de No molestar e identificadores locales de instalación, misión y registro. Estos no se usan como identificadores publicitarios.",
-        "Adjuntos de las publicaciones: fotos y vídeos originales, segmentos seleccionados, disposición, oscurecimiento, silencio y ajustes de texto, registros o pegatinas.",
-        "En iOS, con tu permiso, leemos de HealthKit los pasos, la distancia al caminar o correr, la velocidad, la frecuencia cardiaca y la energía activa y en reposo para generar registros y estadísticas de las misiones que elijas. Los valores importados y las tarjetas y resúmenes que los contienen quedan en los registros privados de tu cuenta. Se excluyen del feed social y de la publicidad. Puedes revocar el acceso en la app Salud de iOS y borrar los registros importados desde MotiDoti."
+        "Adjuntos de las publicaciones: fotos y vídeos originales, segmentos seleccionados, disposición, oscurecimiento, silencio y ajustes de texto, registros o pegatinas."
       ],
       "bullets": []
     },
@@ -58,7 +57,8 @@
     {
       "title": "6. Misiones oficiales integradas y actualizaciones",
       "paragraphs": [
-        "El catálogo público de misiones, los ajustes predeterminados y las ilustraciones están incluidos en la aplicación. Abrir el catálogo o elegir sus imágenes no conecta con un servidor. Las nuevas misiones oficiales llegan mediante actualizaciones de la aplicación. Consultar el catálogo no envía misiones personales, registros, fotos, datos de salud ni tokens de cuenta al exterior. Los APK de distribución directa pueden comprobar actualizaciones y descargar un APK cuando se solicita; los servidores de distribución pueden procesar IP, hora y ruta de la petición y datos HTTP ordinarios. Priorizar el almacenamiento local no significa ausencia de conexiones a Internet."
+        "El catálogo público de misiones, los ajustes predeterminados y las ilustraciones están incluidos en la aplicación. Abrir el catálogo o elegir sus imágenes no conecta con un servidor. Las nuevas misiones oficiales llegan mediante actualizaciones de la aplicación. Consultar el catálogo no envía misiones personales, registros, fotos, datos de salud ni tokens de cuenta al exterior. Los APK de distribución directa pueden comprobar actualizaciones y descargar un APK cuando se solicita; los servidores de distribución pueden procesar IP, hora y ruta de la petición y datos HTTP ordinarios. Priorizar el almacenamiento local no significa ausencia de conexiones a Internet.",
+        "Esta versión de desarrollo consulta el servidor exclusivo de MotiDoti Next mediante HTTPS. Solo descarga el APK cuando eliges actualizar, verifica su hash, identidad y certificado de firma de la app instalada, y lo instala tras la confirmación de Android. Las solicitudes incluyen datos normales de conexión como IP y hora, sin registros privados ni credenciales. El catálogo oficial incluido funciona sin conexión."
       ],
       "bullets": []
     },
@@ -90,7 +90,7 @@
     {
       "title": "10. Elecciones y seguridad",
       "paragraphs": [
-        "Se pueden desactivar mediciones, ayudas o importaciones y revocar permisos en Android o Health Connect. Revocar no elimina datos ya importados; borre el registro si lo desea. El almacenamiento privado y los permisos restringen el acceso; las funciones en línea usan HTTPS. Ningún almacenamiento o transmisión garantiza seguridad absoluta. Bloquear el dispositivo, actualizar el sistema y proteger exportaciones y copias es importante. No se venden datos personales o de salud ni se usan para publicidad. Se aplican los mismos principios a menores; sus tutores pueden consultar sobre tratamiento o eliminación."
+        "Puedes retirar el acceso en Android o Health Connect. Elimina los registros de la cuenta en MotiDoti. Las funciones en línea usan HTTPS. Los registros privados y los datos de salud no se usan para publicidad. Consulta Publicidad y opciones de privacidad para conocer los datos y controles de los SDK."
       ],
       "bullets": []
     },
@@ -99,7 +99,7 @@
       "paragraphs": [
         "Los registros de la cuenta y los metadatos adjuntos se guardan en AWS RDS en Seúl. Los archivos se guardan en AWS S3 privado. Amazon SES envía los correos de verificación y recuperación desde moti-auth@opensky.co.kr.",
         "Los mapas usan OpenStreetMap y relieve de Amazon. Los permisos opcionales de salud usan Android. Las solicitudes HTTPS incluyen IP y hora.",
-        "La política está disponible en el sitio web de OpenSky y sin conexión en la aplicación Android. Al abrir el sitio web se envía información habitual de conexión, como la dirección IP. MotiDoti no usa SDK publicitarios ni de análisis de comportamiento."
+        "La política está disponible en el sitio web de OpenSky y sin conexión en la aplicación Android. Al abrir el sitio web se envía información habitual de conexión, como la dirección IP."
       ],
       "bullets": []
     },
@@ -115,7 +115,7 @@
       "paragraphs": [
         "Operador: OpenSky Co., Ltd.",
         "Correo de privacidad: moti-support@opensky.co.kr",
-        "Servicio: MotiDoti · Paquete Android: com.opensky.motidoti"
+        "Servicio: MotiDoti · Paquete Android: com.dotimoti.app.next"
       ],
       "bullets": []
     },
@@ -137,9 +137,7 @@
         "El servidor devuelve el perfil y las credenciales de sesión. El token de acceso permanece en memoria. Solo se guardan la credencial de renovación cifrada y el perfil en el almacenamiento privado, excluidos de las copias de Android y de registros exportados. No se guardan contraseñas. Las credenciales quedan vinculadas a su servidor.",
         "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
         "Puedes solicitar la eliminación en Ajustes o en el sitio web. En el sitio, confirma tu identidad con la contraseña o el correo vinculado a tu cuenta. La solicitud suspende el acceso y la visibilidad de tus publicaciones. Para cancelar la solicitud, inicia sesión en la app actualizada en un plazo de 30 días y elige Restaurar cuenta. Tras ese plazo, el servicio elimina los registros y después elimina los archivos adjuntos. Las copias de seguridad de la base de datos caducan según su calendario. Los registros de denuncias o auditorías pueden conservarse cuando sea necesario. Los originales de la galería se conservan.",
-        "Al elegir iniciar sesión con Google, recibimos su identificador único, correo y nombre. Los usamos para iniciar sesión o vincular tu cuenta. Nunca recibimos ni guardamos tu contraseña de Google.",
-        "Al iniciar sesión con Apple en iOS, utilizamos el identificador de la cuenta y el correo verificado por Apple para iniciar sesión, vincular una cuenta existente y recuperarla. Si eliges Ocultar mi correo electrónico, recibimos una dirección de retransmisión. Guardamos cifrado el token de actualización de Apple en el servidor para poder revocar la vinculación.",
-        "Si solicitas eliminar una cuenta vinculada con Apple, también solicitamos la revocación del token de inicio de sesión de Apple. Puedes gestionar los datos de salud originales en la app Salud."
+        "Al elegir iniciar sesión con Google, recibimos su identificador único, correo y nombre. Los usamos para iniciar sesión o vincular tu cuenta. Nunca recibimos ni guardamos tu contraseña de Google."
       ],
       "bullets": []
     },
@@ -183,6 +181,18 @@
       "title": "Registros privados de la cuenta",
       "paragraphs": [
         "Las misiones, rutinas, registros de actividad y mediciones de salud derivadas se guardan en tu cuenta de forma privada. El servidor debe confirmar el guardado. Si no puede confirmarse, el contenido que ingresaste sigue en pantalla para volver a intentarlo."
+      ],
+      "bullets": []
+    },
+    {
+      "title": "Publicidad y opciones de privacidad",
+      "paragraphs": [
+        "Las versiones con anuncios usan Google AdMob y el SDK de gestión del consentimiento UMP. Google puede tratar direcciones IP, ubicación aproximada, identificadores del dispositivo o de la aplicación, interacciones con anuncios y con la aplicación, y diagnósticos para mostrar y medir anuncios y prevenir el fraude. La aplicación solicita anuncios no personalizados.",
+        "Los registros de misiones, las notas, las fotos, los vídeos, las rutas GPS y los datos de Health Connect no se envían a los SDK publicitarios.",
+        "Gestione las opciones aplicables en el formulario de consentimiento de Google. Cuando Google exija un acceso para cambiar sus preferencias, podrá abrirlo desde «Privacidad de anuncios» en Ajustes. Las misiones siguen disponibles si falla el consentimiento o no se permiten solicitudes de anuncios.",
+        "MotiDoti no solicita el permiso de ID publicitario de Android ni el permiso de rastreo de Apple. Tampoco envía datos de Salud de Apple al SDK publicitario.",
+        "Eliminar una cuenta de MotiDoti no borra automáticamente los datos publicitarios tratados por Google. Google explica su tratamiento, conservación y opciones de eliminación en https://policies.google.com/privacy y https://policies.google.com/technologies/retention .",
+        "Información sobre datos de anuncios para móviles de Google: https://developers.google.com/admob/android/privacy/play-data-disclosure y https://developers.google.com/admob/ios/privacy/data-disclosure"
       ],
       "bullets": []
     }

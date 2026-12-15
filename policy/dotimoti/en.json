@@ -4,12 +4,12 @@
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/en/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Delete account",
-  "versionCode": 192,
+  "versionCode": 145,
   "sections": [
     {
       "title": "1. Scope and principles",
       "paragraphs": [
-        "com.opensky.motidoti · MotiDoti provides account-based missions, routines and private records, with optional SNS sharing. Joint missions and donations are not included.",
+        "com.dotimoti.app.next · MotiDoti provides account-based missions, routines and private records, with optional SNS sharing. Joint missions and donations are not included.",
         "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
         "MotiDoti is for people aged 18 and over."
       ],
@@ -47,8 +47,7 @@
         "After you consent to the selected data types and grant access, the app reads heart rate, steps, distance, active and total calories, speed and elevation gained already stored in Health Connect. Automatic recording follows the consent, access and calendar-day scope described in section 14; heart rate and speed averages use actual source samples. It does not connect directly to a wearable or receive account credentials for apps such as Zepp. Data may also originate from phone apps; contributing apps are shown and wearable origin is not guaranteed.",
         "Health summaries for user-started runs use the run's start and end times. To find heart-rate or calorie records spanning that window, the app can also query accessible records that began before the run. Unrelated earlier records may be returned during that search; the app retains selected activity-related samples, summaries, intervals, provenance and diagnostic information, not a wholesale copy of all past health history.",
         "Access is read-only: the app does not write to Health Connect or delete its source records. Permission alone does not guarantee synchronization or available data. Source-app delays and interval resolution can cause missing or estimated results; you can import again.",
-        "Health data supports activity records, period statistics, evaluation of your configured success criteria, personal review and user-selected record sharing, not sale, advertising or credit decisions. The app is not for medical diagnosis or treatment. You can revoke individual data permissions in Health Connect settings.",
-        "On iOS, we read steps, walking and running distance, speed, heart rate, and active and resting energy from HealthKit with your permission to produce records and statistics for the missions you choose. Imported values and the record cards and summaries that contain them stay in private account records. They are excluded from social feeds and advertising. You can revoke access in the iOS Health app and delete imported records from MotiDoti."
+        "Health data supports activity records, period statistics, evaluation of your configured success criteria, personal review and user-selected record sharing, not sale, advertising or credit decisions. The app is not for medical diagnosis or treatment. You can revoke individual data permissions in Health Connect settings."
       ],
       "bullets": []
     },
@@ -65,7 +64,8 @@
     {
       "title": "6. Bundled official missions and update connections",
       "paragraphs": [
-        "The public mission catalog, default settings and illustrations are bundled with the app. Opening the catalog or selecting its images does not contact a server. New official missions arrive in app updates. Catalog browsing does not send your missions, activity records, photos, health readings or account tokens to an external server."
+        "The public mission catalog, default settings and illustrations are bundled with the app. Opening the catalog or selecting its images does not contact a server. New official missions arrive in app updates. Catalog browsing does not send your missions, activity records, photos, health readings or account tokens to an external server.",
+        "This development build checks the dedicated MotiDoti Next update server over HTTPS. APK files are downloaded only when you choose to update, verified against their hash, app identity and installed signing certificate, and installed after Android confirmation. Requests involve normal connection information such as IP address and request time, not private records or account credentials. The bundled official mission catalog remains available offline."
       ],
       "bullets": []
     },
@@ -97,9 +97,7 @@
     {
       "title": "10. Your choices and security",
       "paragraphs": [
-        "You can disable measurements, helpers or automatic imports and revoke permissions in Android or Health Connect. Revoking permission does not remove previously imported data; delete the corresponding records if desired.",
-        "App-private storage and operating-system permissions restrict access, and online features use HTTPS. No storage or transmission method guarantees absolute security. Device locks, system updates and secure management of exports/backups remain important.",
-        "Personal and health data is not sold or used for advertising. The same protection principles apply to children's information; guardians may contact the operator about processing or deletion."
+        "You can revoke access in Android or Health Connect. To delete an account record, delete it in MotiDoti. Online features use HTTPS. Private records and health data are not used for advertising. See Advertising and privacy choices for SDK data and controls."
       ],
       "bullets": []
     },
@@ -108,7 +106,7 @@
       "paragraphs": [
         "Account records and attachment metadata are stored in AWS RDS in Seoul. Uploaded files are stored in private AWS S3 storage. Amazon SES sends verification and account recovery emails from moti-auth@opensky.co.kr.",
         "Maps use OpenStreetMap and Amazon terrain tiles. Optional health permissions use Android services. HTTPS requests to the account server include IP addresses and request times.",
-        "This policy is available on the OpenSky website and offline in the Android app. Opening the website sends standard connection information such as your IP address. MotiDoti does not use advertising or behavioral analytics SDKs."
+        "This policy is available on the OpenSky website and offline in the Android app. Opening the website sends standard connection information such as your IP address."
       ],
       "bullets": []
     },
@@ -124,7 +122,7 @@
       "paragraphs": [
         "Operator: OpenSky Co., Ltd.",
         "Privacy contact email: moti-support@opensky.co.kr",
-        "Service: MotiDoti · Android package: com.opensky.motidoti"
+        "Service: MotiDoti · Android package: com.dotimoti.app.next"
       ],
       "bullets": []
     },
@@ -146,9 +144,7 @@
         "The server returns your account profile and session credentials. The access token stays in memory. Only an encrypted refresh credential and profile are saved in app-private storage excluded from Android backup and exported record backups. Passwords are not saved. Saved credentials are bound to their server.",
         "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
         "You can request deletion through Settings or the website. On the website, verify your identity with your password or the email address linked to your account. Account access and post visibility stop on request. To cancel the request, sign in to the updated app within 30 days and choose Restore account. After the grace period, the service deletes account records and separately removes stored attachments. Database backups expire on their backup schedule. Report or audit records may be retained where necessary. Gallery originals are unaffected.",
-        "When you choose Google sign-in, Google provides your unique account identifier, email and display name. We use them to sign in or link your account. We never receive or store your Google password.",
-        "When you choose Sign in with Apple on iOS, we use the account identifier and the email address verified by Apple for sign-in, account linking and account recovery. If you choose Hide My Email, we receive a relay address. We store the Apple refresh token encrypted on our server so we can revoke the connection.",
-        "When you request deletion of an account linked to Apple, we also request revocation of its Apple sign-in token. You can manage the original health data in the Health app."
+        "When you choose Google sign-in, Google provides your unique account identifier, email and display name. We use them to sign in or link your account. We never receive or store your Google password."
       ],
       "bullets": []
     },
@@ -192,6 +188,18 @@
       "title": "Private account records",
       "paragraphs": [
         "Private missions, routines, saved activity records and derived health measurements are stored in your account. The server must confirm a record save. If it cannot be confirmed, your input stays on the screen so you can try again."
+      ],
+      "bullets": []
+    },
+    {
+      "title": "Advertising and privacy choices",
+      "paragraphs": [
+        "Ad-enabled versions use Google AdMob and the UMP consent SDK. Google may process IP addresses, approximate location, device or app identifiers, ad and app interactions, and diagnostics to serve and measure ads and prevent fraud. The app requests non-personalized ads.",
+        "Mission records, notes, photos, videos, GPS routes and Health Connect data are not sent to advertising SDKs.",
+        "Manage applicable choices in Google's consent form. When Google requires a privacy entry point, reopen it through Ad privacy choices in Settings. Missions remain usable when consent fails or ad requests are not allowed.",
+        "MotiDoti does not request the Android advertising ID permission or Apple's tracking permission. It does not send Apple Health data to the ad SDK.",
+        "Deleting a MotiDoti account does not automatically delete advertising data processed by Google. Google explains its processing, retention and deletion controls at https://policies.google.com/privacy and https://policies.google.com/technologies/retention.",
+        "Google Mobile Ads disclosures: https://developers.google.com/admob/android/privacy/play-data-disclosure and https://developers.google.com/admob/ios/privacy/data-disclosure"
       ],
       "bullets": []
     }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render public Moti policies exported from the actual Android runtime; no duplicate translations."""
+"""Render the current and archived public Moti policies."""
 import argparse,json,re
 from hashlib import sha256
 from pathlib import Path
@@ -10,6 +10,7 @@ COMPANY_BASE='https://opensky.co.kr/motidoti/privacy/'
 WORDMARK='motidoti-wordmark.svg'
 WORDMARK_KEY=sha256((ROOT/'dotimoti/privacy'/WORDMARK).read_bytes()).hexdigest()[:12]
 PREVIOUS_POLICY='2026-11-27'
+PRE_ADS_ARCHIVE='before-advertising'
 HISTORY_LABELS={
     'ko': ('이전 개인정보처리방침', '현재 개인정보처리방침', '측정 경로의 처리 방식을 변경했습니다. GPS 원본과 지도 이미지는 계정 서버에 저장하지 않으며, 사진에는 경로선을 선택해 추가할 수 있습니다.'),
     'en': ('Previous privacy policy', 'Current privacy policy', 'We changed how activity routes are handled. The account server does not store raw GPS data or map images. You can choose to add a route outline to a photo.'),
@@ -24,13 +25,13 @@ def render(language, source, base=BASE, archived=False):
     code,path,name,title,_=language
     assert source['language']==code and source['publicUrl'] in (BASE+path, COMPANY_BASE+path)
     assert re.fullmatch(r'\d{4}-\d{2}-\d{2}',source['effectiveDate'])
-    assert len(source['sections'])==20
+    assert len(source['sections']) in (20,21)
     nav=''.join(f'<a href="{base}{p}" lang="{c}" hreflang="{c}"'+(' aria-current="page"' if c==code else '')+f'>{e(n)}</a>' for c,p,n,_,_ in LANGUAGES)
     alternates=''.join(f'<link rel="alternate" hreflang="{c}" href="{base}{p}">' for c,p,_,_,_ in LANGUAGES)
     company=base.startswith(COMPANY_BASE)
     policy_base=COMPANY_BASE if company else BASE
     apps=app_navigation('dotimoti',path,DOIT_COMPANY_BASE) if company else app_navigation('dotimoti',path)
-    content=article(code,source['sections'],expected=20)
+    content=article(code,source['sections'],expected=len(source['sections']))
     wordmark_url=f'{policy_base}{WORDMARK}?v={WORDMARK_KEY}'
     previous, current, change=HISTORY_LABELS[code]
     if archived:
@@ -38,6 +39,9 @@ def render(language, source, base=BASE, archived=False):
     else:
         previous_url=f'{policy_base}archive/{PREVIOUS_POLICY}/{path}'
         history=f'<p>{e(change)}</p><p><a href="{previous_url}">{e(previous)} · {PREVIOUS_POLICY}</a></p>'
+        if len(source['sections']) == 21:
+            before_ads_url=f'{policy_base}archive/{PRE_ADS_ARCHIVE}/{path}'
+            history+=f'<p><a href="{before_ads_url}">{e(previous)} · 2026-12-15</a></p>'
     return f'''<!doctype html>
 <html lang="{code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MotiDoti · {e(title)}</title><link rel="canonical" href="{base}{path}">{alternates}
@@ -63,12 +67,15 @@ def main():
         (policies, output, base, False),
         (policies/'archive'/PREVIOUS_POLICY, output/'archive'/PREVIOUS_POLICY,
          f'{base}archive/{PREVIOUS_POLICY}/', True),
+        (policies/'archive'/PRE_ADS_ARCHIVE, output/'archive'/PRE_ADS_ARCHIVE,
+         f'{base}archive/{PRE_ADS_ARCHIVE}/', True),
     )
     for sources, pages, page_base, archived in revisions:
         for language in LANGUAGES:
             source=json.loads((sources/f'{language[0]}.json').read_text())
             if archived:
-                assert source['effectiveDate']==PREVIOUS_POLICY
+                assert source['effectiveDate'] in (PREVIOUS_POLICY,'2026-12-15')
+                assert len(source['sections'])==20
             target=pages/language[1]/'index.html'
             rendered=render(language, source, page_base, archived)
             if args.check:
