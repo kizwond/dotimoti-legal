@@ -3,7 +3,7 @@
 import json
 from html.parser import HTMLParser
 from build_privacy import ROOT,LANGUAGES,LEGACY_BASE,render as render_doit
-from build_moti_privacy import render as render_moti,BASE,COMPANY_BASE
+from build_moti_privacy import AD_TRANSFER_INFO, BASE, COMPANY_BASE, public_sections, render as render_moti
 
 class Articles(HTMLParser):
     def __init__(self):super().__init__();self.current=None;self.section=None;self.capture=None;self.parts=[];self.articles={};self.links=[]
@@ -33,7 +33,13 @@ for language in LANGUAGES:
         if app=='dotimoti':
             source=json.loads((ROOT/'policy/dotimoti'/f'{code}.json').read_text())
             assert raw==render_moti(language,source)
-            assert parser.articles[code]==source['sections'],(code,'Moti text drift')
+            sections=parser.articles[code]
+            assert sections==public_sections(code,source['sections']),(code,'Moti public text drift')
+            if len(source['sections'])==21:
+                assert sections[:-1]==source['sections'][:-1]
+                assert sections[-1]['paragraphs'][:-1]==source['sections'][-1]['paragraphs']
+                assert AD_TRANSFER_INFO in sections[-1]['paragraphs'][-1]
+                assert 'Google Asia Pacific Pte. Ltd.' in sections[-1]['paragraphs'][-1]
             assert source['publicUrl'] in (BASE+path, COMPANY_BASE+path) and isinstance(source['versionCode'], int) and source['versionCode'] > 0
             assert not any('ZIP' in s for s in source['sections'][8]['paragraphs'])
             assert source['deletionUrl'] in [a.get('href') for a in parser.links]

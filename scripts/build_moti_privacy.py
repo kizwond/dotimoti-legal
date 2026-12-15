@@ -11,6 +11,16 @@ WORDMARK='motidoti-wordmark.svg'
 WORDMARK_KEY=sha256((ROOT/'dotimoti/privacy'/WORDMARK).read_bytes()).hexdigest()[:12]
 PREVIOUS_POLICY='2026-11-27'
 PRE_ADS_ARCHIVE='before-advertising'
+AD_TRANSFER_INFO='https://business.safety.google/adsdatatransfers/'
+AD_PROVIDER_NOTICE={
+    'ko': '대한민국 결제 프로필에 적용되는 Google 표준 약관의 AdMob 계약 법인은 Google Asia Pacific Pte. Ltd.입니다. 광고가 포함된 버전에서 Google은 표준 광고 게재에 필요한 데이터를 독립적으로 처리하며, 해당 데이터는 대한민국 밖의 Google 데이터센터에서 처리될 수 있습니다. Google의 광고 데이터 국외 처리 안내',
+    'en': 'The AdMob contracting entity under Google’s standard terms for our South Korean payments profile is Google Asia Pacific Pte. Ltd. In versions with ads, Google acts as an independent controller for standard ad serving, and related data may be processed at Google data centers outside South Korea. Google’s information on international transfers of advertising data',
+    'ja': '韓国のお支払いプロファイルに適用されるGoogleの標準利用規約では、AdMobの契約相手はGoogle Asia Pacific Pte. Ltd.です。広告を含むバージョンでは、Googleが通常の広告配信に必要なデータを独立した管理者として処理し、そのデータは韓国外のGoogleデータセンターで処理される場合があります。広告データの国外移転に関するGoogleの案内',
+    'zh-Hans': '根据适用于韩国付款资料的 Google 标准条款，AdMob 的签约实体为 Google Asia Pacific Pte. Ltd.。在含广告的版本中，Google 作为独立的数据控制者处理标准广告投放所需的数据，相关数据可能在韩国境外的 Google 数据中心处理。Google 关于广告数据跨境传输的说明',
+    'zh-Hant': '依照適用於韓國付款資料的 Google 標準條款，AdMob 的簽約實體為 Google Asia Pacific Pte. Ltd.。在含廣告的版本中，Google 以獨立資料控制者的身分處理標準廣告放送所需的資料，相關資料可能在韓國境外的 Google 資料中心處理。Google 關於廣告資料跨境傳輸的說明',
+    'es': 'Según las condiciones estándar de Google para nuestro perfil de pagos de Corea del Sur, la entidad contratante de AdMob es Google Asia Pacific Pte. Ltd. En las versiones con anuncios, Google actúa como responsable independiente para la publicación habitual de anuncios. Los datos relacionados pueden tratarse en centros de datos de Google fuera de Corea del Sur. Información de Google sobre las transferencias internacionales de datos publicitarios',
+    'vi': 'Theo điều khoản tiêu chuẩn của Google áp dụng cho hồ sơ thanh toán tại Hàn Quốc, pháp nhân ký hợp đồng AdMob là Google Asia Pacific Pte. Ltd. Trong phiên bản có quảng cáo, Google là bên kiểm soát dữ liệu độc lập đối với việc phân phối quảng cáo thông thường. Dữ liệu liên quan có thể được xử lý tại các trung tâm dữ liệu của Google bên ngoài Hàn Quốc. Thông tin của Google về việc chuyển dữ liệu quảng cáo ra nước ngoài',
+}
 HISTORY_LABELS={
     'ko': ('이전 개인정보처리방침', '현재 개인정보처리방침', '측정 경로의 처리 방식을 변경했습니다. GPS 원본과 지도 이미지는 계정 서버에 저장하지 않으며, 사진에는 경로선을 선택해 추가할 수 있습니다.'),
     'en': ('Previous privacy policy', 'Current privacy policy', 'We changed how activity routes are handled. The account server does not store raw GPS data or map images. You can choose to add a route outline to a photo.'),
@@ -20,6 +30,13 @@ HISTORY_LABELS={
     'es': ('Política de privacidad anterior', 'Política de privacidad vigente', 'Cambiamos cómo se procesan las rutas de actividad. El servidor de cuentas no guarda datos GPS sin procesar ni imágenes de mapas. Puedes añadir el trazado a una foto.'),
     'vi': ('Chính sách quyền riêng tư trước đây', 'Chính sách quyền riêng tư hiện hành', 'Chúng tôi đã thay đổi cách xử lý lộ trình đo. Máy chủ tài khoản không lưu dữ liệu GPS thô hoặc ảnh bản đồ. Bạn có thể thêm đường lộ trình vào ảnh.'),
 }
+
+def public_sections(code, sections, archived=False):
+    if archived or len(sections) == 20:
+        return sections
+    advertising=sections[-1]
+    clarification=f'{AD_PROVIDER_NOTICE[code]} ({AD_TRANSFER_INFO})'
+    return [*sections[:-1], {**advertising, 'paragraphs': [*advertising['paragraphs'], clarification]}]
 
 def render(language, source, base=BASE, archived=False):
     code,path,name,title,_=language
@@ -31,7 +48,8 @@ def render(language, source, base=BASE, archived=False):
     company=base.startswith(COMPANY_BASE)
     policy_base=COMPANY_BASE if company else BASE
     apps=app_navigation('dotimoti',path,DOIT_COMPANY_BASE) if company else app_navigation('dotimoti',path)
-    content=article(code,source['sections'],expected=len(source['sections']))
+    sections=public_sections(code, source['sections'], archived)
+    content=article(code,sections,expected=len(source['sections']))
     wordmark_url=f'{policy_base}{WORDMARK}?v={WORDMARK_KEY}'
     previous, current, change=HISTORY_LABELS[code]
     if archived:

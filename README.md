@@ -17,6 +17,8 @@
 
 원본은 새 모티 앱의 `privacyPolicySections` 런타임 결과입니다. `MotiPublicPrivacyInstrumentedTest`가 실제7언어 본문·공개 URL·시행일을 추출하고 공개 링크 콜백을 검사합니다. 앱의 `scripts/sync_moti_privacy.py`로 `policy/dotimoti/*.json`을 동기화한 뒤 다음을 실행합니다.
 
+광고 포함 빌드의 공개 페이지에는 `build_moti_privacy.py`에서 확인된 Google 계약 법인과 국외 처리 안내를 보완합니다. 심사 빌드의 앱 내 정책에 있는 공개 방침 링크에서 이 내용을 확인할 수 있습니다.
+
 ```
 python3 scripts/build_privacy.py
 python3 scripts/build_moti_privacy.py
