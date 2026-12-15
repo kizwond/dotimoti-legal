@@ -1,7 +1,7 @@
 {
   "language": "es",
   "effectiveDate": "2026-11-27",
-  "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/es/",
+  "publicUrl": "https://opensky.co.kr/motidoti/privacy/es/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Eliminar cuenta",
   "versionCode": 192,
@@ -65,8 +65,7 @@
     {
       "title": "7. Mapas y altitud del terreno",
       "paragraphs": [
-        "Mostrar el mapa de un registro solicita teselas regionales a OpenStreetMap con datos de conexión ordinarios. No se suben archivos GPS originales ni valores de salud, aunque las teselas pueden revelar la zona consultada. «Ocultar mapa» muestra solo la forma de la ruta sin pedir teselas para ese registro; «Mostrar mapa» restaura el fondo. No borra el GPS ni detiene la medición, y la forma de la ruta puede identificar un lugar.",
-        "Las actividades con GPS y altitud activados calculan automáticamente la altitud del terreno al guardar; registros anteriores sin corregir también pueden corregirse al abrirlos. Aunque el fondo esté oculto, si faltan teselas en caché se solicitan teselas Terrarium a s3.amazonaws.com/elevation-tiles-prod. Se envían identificadores de tesela y conexión, no archivos GPS, horas de actividad ni datos de salud. Si falla, se preserva el original y se reintenta al volver. La altitud del terreno puede diferir de pisos de edificios o tableros de puentes."
+        "Durante la medición, el mapa puede solicitar teselas del área visible. El proveedor recibe los identificadores y los datos habituales de conexión. El GPS original se procesa en el dispositivo. El servidor de la cuenta no recibe datos GPS originales ni imágenes del mapa. Puedes añadir el trazado a una foto. Quienes puedan verla podrían deducir la ubicación a partir del trazado."
       ],
       "bullets": []
     },
@@ -99,7 +98,7 @@
       "paragraphs": [
         "Los registros de la cuenta y los metadatos adjuntos se guardan en AWS RDS en Seúl. Los archivos se guardan en AWS S3 privado. Amazon SES envía los correos de verificación y recuperación desde moti-auth@opensky.co.kr.",
         "Los mapas usan OpenStreetMap y relieve de Amazon. Los permisos opcionales de salud usan Android. Las solicitudes HTTPS incluyen IP y hora.",
-        "Esta política se publica en GitHub Pages, donde GitHub puede procesar direcciones IP y datos normales de conexión. El mismo texto está incluido en la aplicación para leerlo sin conexión. MotiDoti no incluye actualmente SDK de publicidad ni análisis de comportamiento."
+        "La política está disponible en el sitio web de OpenSky y sin conexión en la aplicación Android. Al abrir el sitio web se envía información habitual de conexión, como la dirección IP. MotiDoti no usa SDK publicitarios ni de análisis de comportamiento."
       ],
       "bullets": []
     },
@@ -113,7 +112,7 @@
     {
       "title": "13. Operador y contacto de privacidad",
       "paragraphs": [
-        "Operador: opensky",
+        "Operador: OpenSky Co., Ltd.",
         "Correo de privacidad: moti-support@opensky.co.kr",
         "Servicio: MotiDoti · Paquete Android: com.opensky.motidoti"
       ],
@@ -181,7 +180,7 @@
     {
       "title": "Registros privados de la cuenta",
       "paragraphs": [
-        "Las misiones, rutinas, registros y adjuntos privados se guardan por HTTPS en la cuenta. Las copias locales protegen ediciones sin conexión y reintentan al reconectar o reiniciar. Los conflictos se conservan para revisión. Los reintentos no detienen la medición. No se importan registros antiguos."
+        "Las misiones, rutinas, registros de actividad y mediciones de salud derivadas se guardan en tu cuenta de forma privada. El servidor debe confirmar el guardado. Si no puede confirmarse, el contenido que ingresaste sigue en pantalla para volver a intentarlo."
       ],
       "bullets": []
     }

@@ -1,7 +1,7 @@
 {
   "language": "en",
   "effectiveDate": "2026-11-27",
-  "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/en/",
+  "publicUrl": "https://opensky.co.kr/motidoti/privacy/en/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Delete account",
   "versionCode": 192,
@@ -72,9 +72,7 @@
     {
       "title": "7. Maps and terrain elevation",
       "paragraphs": [
-        "Displaying a record's map background requests regional map tiles from OpenStreetMap, with ordinary connection information. Original GPS route files and health readings are not uploaded to the tile server, but tile identifiers can reveal the viewed area.",
-        "The per-record route menu provides ‘Hide map’, which keeps the route shape visible without requesting map tiles for that record, and ‘Show map’, which restores the background. This choice does not delete original GPS data or stop measurement. A route shape itself may identify a place.",
-        "Runs with GPS and route elevation enabled automatically calculate terrain elevation when saved. Existing uncorrected records may also be corrected when viewed. Regardless of per-record map-background visibility, missing cached tiles are requested from s3.amazonaws.com/elevation-tiles-prod. Tile identifiers and connection information are sent, not original GPS files, activity timestamps or health readings. Failed corrections preserve original data and retry on the next visit. Terrain height may differ from building floors or bridge decks."
+        "The map can request tiles for the displayed area during measurement. The map provider receives tile IDs and standard connection information. Raw GPS data is processed on the device. The account server does not receive raw GPS data or map images. You can add the route outline to a photo. People who can view that photo may infer the location from the outline."
       ],
       "bullets": []
     },
@@ -109,7 +107,7 @@
       "paragraphs": [
         "Account records and attachment metadata are stored in AWS RDS in Seoul. Uploaded files are stored in private AWS S3 storage. Amazon SES sends verification and account recovery emails from moti-auth@opensky.co.kr.",
         "Maps use OpenStreetMap and Amazon terrain tiles. Optional health permissions use Android services. HTTPS requests to the account server include IP addresses and request times.",
-        "This policy is published on GitHub Pages, where GitHub may process IP addresses and normal connection information. The same text is bundled in the app and can be read offline. The current MotiDoti app does not include advertising or behavioral analytics SDKs."
+        "This policy is available on the OpenSky website and offline in the Android app. Opening the website sends standard connection information such as your IP address. MotiDoti does not use advertising or behavioral analytics SDKs."
       ],
       "bullets": []
     },
@@ -123,7 +121,7 @@
     {
       "title": "13. Operator and privacy contact",
       "paragraphs": [
-        "Operator: opensky",
+        "Operator: OpenSky Co., Ltd.",
         "Privacy contact email: moti-support@opensky.co.kr",
         "Service: MotiDoti · Android package: com.opensky.motidoti"
       ],
@@ -191,7 +189,7 @@
     {
       "title": "Private account records",
       "paragraphs": [
-        "Private missions, routines, records and attached photos, videos, routes and health data are stored in your account database over HTTPS. Device copies protect offline edits and retry uploads after reconnection or restart. Conflicting versions are preserved for review. Background retries never stop an active measurement. Old device records are not imported."
+        "Private missions, routines, saved activity records and derived health measurements are stored in your account. The server must confirm a record save. If it cannot be confirmed, your input stays on the screen so you can try again."
       ],
       "bullets": []
     }

@@ -1,7 +1,7 @@
 {
   "language": "vi",
   "effectiveDate": "2026-11-27",
-  "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/vi/",
+  "publicUrl": "https://opensky.co.kr/motidoti/privacy/vi/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Xóa tài khoản",
   "versionCode": 192,
@@ -65,8 +65,7 @@
     {
       "title": "7. Bản đồ và độ cao địa hình",
       "paragraphs": [
-        "Hiển thị nền bản đồ của kết quả sẽ yêu cầu ô bản đồ khu vực từ OpenStreetMap cùng thông tin kết nối thông thường. Không tải tệp GPS gốc hay số liệu sức khỏe lên máy chủ bản đồ, nhưng mã ô có thể tiết lộ vùng đang xem. “Ẩn bản đồ” giữ hình lộ trình, không yêu cầu ô bản đồ cho bản ghi đó; “Hiện bản đồ” khôi phục nền. Không xóa GPS gốc hay dừng đo; hình lộ trình tự nó cũng có thể xác định địa điểm.",
-        "Hoạt động bật GPS và độ cao lộ trình tự tính độ cao địa hình khi lưu; bản ghi cũ chưa hiệu chỉnh có thể tự hiệu chỉnh khi xem. Dù ẩn nền hay không, nếu thiếu bộ đệm vẫn yêu cầu ô địa hình Terrarium từ s3.amazonaws.com/elevation-tiles-prod. Chỉ gửi mã ô và kết nối, không gửi GPS gốc, thời gian hoạt động hay dữ liệu sức khỏe. Nếu lỗi, giữ bản gốc và thử lại lần xem sau. Độ cao địa hình có thể khác tầng nhà hoặc mặt cầu thực tế."
+        "Khi đo, bản đồ có thể yêu cầu các ô của khu vực hiển thị. Nhà cung cấp bản đồ nhận mã ô và thông tin kết nối thông thường. Dữ liệu GPS gốc được xử lý trên thiết bị. Máy chủ tài khoản không nhận dữ liệu GPS gốc hoặc ảnh bản đồ. Bạn có thể thêm đường đi vào ảnh. Người được xem ảnh có thể suy ra địa điểm từ đường đi."
       ],
       "bullets": []
     },
@@ -99,7 +98,7 @@
       "paragraphs": [
         "Bản ghi tài khoản và thông tin tệp đính kèm được lưu trong AWS RDS tại Seoul. Các tệp tải lên được lưu trong AWS S3 riêng tư. Amazon SES gửi thư xác minh và khôi phục tài khoản từ moti-auth@opensky.co.kr.",
         "Bản đồ dùng OpenStreetMap và địa hình Amazon. Quyền sức khỏe tùy chọn dùng Android. Yêu cầu HTTPS chứa IP và thời điểm yêu cầu.",
-        "Chính sách này được công bố trên GitHub Pages; GitHub có thể xử lý địa chỉ IP và thông tin kết nối thông thường khi truy cập. Cùng nội dung được tích hợp trong ứng dụng để đọc ngoại tuyến. MotiDoti hiện không có SDK quảng cáo hoặc phân tích hành vi."
+        "Có thể đọc chính sách này trên trang web OpenSky và đọc ngoại tuyến trong ứng dụng Android. Trang web nhận thông tin kết nối thông thường như địa chỉ IP. MotiDoti không sử dụng SDK quảng cáo hoặc phân tích hành vi."
       ],
       "bullets": []
     },
@@ -113,7 +112,7 @@
     {
       "title": "13. Đơn vị vận hành và liên hệ",
       "paragraphs": [
-        "Đơn vị vận hành: opensky",
+        "Đơn vị vận hành: OpenSky Co., Ltd.",
         "Email riêng tư: moti-support@opensky.co.kr",
         "Dịch vụ: MotiDoti · Gói Android: com.opensky.motidoti"
       ],
@@ -181,7 +180,7 @@
     {
       "title": "Ghi chép riêng tư của tài khoản",
       "paragraphs": [
-        "Nhiệm vụ, lịch trình, bản ghi và ảnh, video, đường đi, sức khỏe riêng được lưu HTTPS vào DB tài khoản. Bản sao thiết bị bảo vệ sửa ngoại tuyến, gửi lại khi kết nối hoặc khởi động lại. Giữ bản xung đột để xem xét. Gửi nền không dừng đo. Không nhập bản ghi cũ."
+        "Nhiệm vụ, quy trình, bản ghi hoạt động và dữ liệu sức khỏe đã tổng hợp được lưu riêng tư trong tài khoản. Bản ghi được lưu khi máy chủ xác nhận. Nếu chưa xác nhận được, nội dung đã nhập vẫn ở trên màn hình để bạn thử lại."
       ],
       "bullets": []
     }

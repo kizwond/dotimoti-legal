@@ -1,7 +1,7 @@
 {
   "language": "zh-Hant",
   "effectiveDate": "2026-11-27",
-  "publicUrl": "https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/zh-hant/",
+  "publicUrl": "https://opensky.co.kr/motidoti/privacy/zh-hant/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "刪除帳號",
   "versionCode": 192,
@@ -65,8 +65,7 @@
     {
       "title": "7. 地圖與地形海拔",
       "paragraphs": [
-        "顯示記錄的地圖背景時，向OpenStreetMap請求所在地區的地圖瓦片併傳送一般連線資訊。不上傳GPS原始路線檔案或健康值，但瓦片標識可推測檢視區域。每條記錄的“隱藏地圖”僅顯示路線形狀，不請求該記錄的地圖瓦片；“顯示地圖”恢復背景。此選擇不會刪除原始GPS資料或停止測量，路線形狀本身也可能暴露地點。",
-        "啟用GPS及路線海拔的活動在儲存時自動計算地形海拔，歷史未校正記錄也可能在檢視時自動校正。無論是否顯示地圖背景，若無快取，均會請求 s3.amazonaws.com/elevation-tiles-prod 的Terrarium地形瓦片。傳送瓦片標識及連線資訊，不傳送原始GPS檔案、活動時間或健康值。校正失敗會保留原始資料，並在下次檢視時重試。地形海拔可能不同於建築樓層或橋面的實際高度。"
+        "測量期間，地圖可能請求目前區域的圖磚。地圖供應商會收到圖磚識別碼及一般連線資訊。原始 GPS 資料在裝置上處理，帳號伺服器不接收原始 GPS 資料或地圖圖片。你可在照片加上路線輪廓。有權檢視照片的人可能依輪廓推測地點。"
       ],
       "bullets": []
     },
@@ -99,7 +98,7 @@
       "paragraphs": [
         "帳號紀錄和附件中繼資料存放於首爾的 AWS RDS，已上傳檔案存放於私人 AWS S3。Amazon SES 透過 moti-auth@opensky.co.kr 發送驗證及復原帳號郵件。",
         "地圖使用OpenStreetMap與Amazon地形圖磚。選用健康權限使用Android服務。帳號伺服器HTTPS請求包含IP與請求時間。",
-        "本政策發布於GitHub Pages；造訪時GitHub可能處理IP位址等一般連線資訊。應用程式內建相同正文，可離線閱讀。目前MotiDoti不包含廣告或行為分析SDK。"
+        "你可在 OpenSky 網站查看本政策，也可在 Android 應用程式離線閱讀。造訪網站會傳送 IP 位址等一般連線資訊。MotiDoti 不使用廣告或行為分析 SDK。"
       ],
       "bullets": []
     },
@@ -113,7 +112,7 @@
     {
       "title": "13. 運營者與隱私聯絡",
       "paragraphs": [
-        "運營者：opensky",
+        "運營者：OpenSky Co., Ltd.",
         "隱私聯絡郵箱：moti-support@opensky.co.kr",
         "服務：MotiDoti · Android 套件：com.opensky.motidoti"
       ],
@@ -181,7 +180,7 @@
     {
       "title": "帳號私密紀錄",
       "paragraphs": [
-        "私人任務、例程、紀錄及照片、影片、路線與健康資料經HTTPS存入帳號資料庫。裝置副本保護離線編輯，重連或重啟後重試上傳。衝突版本保留待確認，背景重試不會停止測量。不匯入舊裝置紀錄。"
+        "私人任務、例程、已儲存的活動紀錄及彙整健康資料保存在帳號中。伺服器確認後才算儲存成功。若無法確認，輸入的內容會保留在畫面上，供你再次嘗試。"
       ],
       "bullets": []
     }
