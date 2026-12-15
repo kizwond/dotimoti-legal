@@ -49,6 +49,10 @@ def render(source, base=BASE):
     company = source['company']
     privacy = source['privacyUrl'] if base == COMPANY_BASE else 'https://kizwond.github.io/dotimoti-legal/dotimoti/privacy/'
     effective = source['effectiveDate']
+    edition = f"{e(source['edition'])} · " if source.get('edition') else ''
+    history = (
+        ' · <a href="https://opensky.co.kr/service-policies/motidoti/terms/?version=3">내부 테스트 적용본</a>'
+        if base == COMPANY_BASE else '')
     draft = '' if source['effectiveDateConfirmed'] else (
         '<p class="draft" role="note">검토본 · 시행일은 회사 확정 전 예정일입니다.</p>')
     return f'''<!doctype html>
@@ -57,9 +61,9 @@ def render(source, base=BASE):
 <style>
 *{{box-sizing:border-box}}body{{margin:0;background:#f5f8fb;color:#183444;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.8;overflow-wrap:anywhere}}main{{max-width:920px;margin:auto;padding:32px 20px 64px}}header{{border-bottom:1px solid #d7e1e9;padding-bottom:24px}}h1{{font-size:clamp(28px,6vw,44px);line-height:1.25;letter-spacing:-.03em}}h2{{font-size:22px;margin:32px 0 12px;line-height:1.45}}p,li{{font-size:16px}}p{{margin:0 0 14px}}ul{{padding-left:22px}}nav{{display:flex;flex-wrap:wrap;gap:8px 16px;margin:12px 0}}a{{color:#285575}}a[aria-current]{{font-weight:800;text-decoration-thickness:3px;text-underline-offset:6px}}.muted,footer{{color:#536b7c}}footer{{border-top:1px solid #d7e1e9;margin-top:40px;padding-top:20px}}a:focus-visible{{outline:3px solid #f47a2b;outline-offset:4px}}
 .wordmark{{display:block;width:120px;max-width:100%;height:auto;margin-bottom:10px}}.draft{{background:#fff4e5;border:1px solid #f4b266;border-radius:10px;padding:10px 14px;color:#7a3d00}}
-</style></head><body><main><header><img class="wordmark" src="../privacy/motidoti-wordmark.svg?v={WORDMARK_KEY}" width="120" height="27" alt=""><p class="muted">모티도티 · 주식회사 오픈스카이</p><h1>{e(source['title'])}</h1><p>시행일 <time datetime="{effective}">{effective}</time> · 버전 {e(source['version'])}</p>{draft}<p class="muted">MotiDoti · Play: com.opensky.motidoti</p><nav aria-label="문서 이동"><a href="{base}" aria-current="page">이용약관</a><a href="{e(privacy)}">개인정보처리방침</a><a href="{e(source['deletionUrl'])}">계정 삭제 요청</a></nav></header>
+</style></head><body><main><header><img class="wordmark" src="../privacy/motidoti-wordmark.svg?v={WORDMARK_KEY}" width="120" height="27" alt=""><p class="muted">모티도티 · 주식회사 오픈스카이</p><h1>{e(source['title'])}</h1><p>{edition}시행일 <time datetime="{effective}">{effective}</time> · 버전 {e(source['version'])}</p>{draft}<p class="muted">MotiDoti · Play: com.opensky.motidoti</p><nav aria-label="문서 이동"><a href="{base}" aria-current="page">이용약관</a><a href="{e(privacy)}">개인정보처리방침</a><a href="{e(source['deletionUrl'])}">계정 삭제 요청</a></nav></header>
 {article(source['sections'])}
-<footer><p>{e(company['name'])} · 대표 {e(company['representative'])} · 사업자등록번호 {e(company['registrationNumber'])}<br>{e(company['address'])} · <a href="tel:+82{company['phone'].replace('-', '')[1:]}">{e(company['phone'])}</a> · <a href="mailto:{e(company['email'])}">{e(company['email'])}</a></p><a href="{e(privacy)}">개인정보처리방침</a> · <a href="https://kizwond.github.io/dotimoti-legal/dotimoti/child-safety/">아동 안전 기준</a> · <a href="https://kizwond.github.io/dotimoti-legal/dotimoti/data-deletion/">데이터 삭제 안내</a></footer></main></body></html>
+<footer><p>{e(company['name'])} · 대표 {e(company['representative'])} · 사업자등록번호 {e(company['registrationNumber'])}<br>{e(company['address'])} · <a href="tel:+82{company['phone'].replace('-', '')[1:]}">{e(company['phone'])}</a> · <a href="mailto:{e(company['email'])}">{e(company['email'])}</a></p><a href="{e(privacy)}">개인정보처리방침</a> · <a href="https://kizwond.github.io/dotimoti-legal/dotimoti/child-safety/">아동 안전 기준</a> · <a href="https://opensky.co.kr/motidoti/guide/account#deletion">데이터 삭제 안내</a>{history}</footer></main></body></html>
 '''
 
 
