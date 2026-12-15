@@ -65,7 +65,8 @@
     {
       "title": "7. Mapas y altitud del terreno",
       "paragraphs": [
-        "Durante la medición, el mapa puede solicitar teselas del área visible. El proveedor recibe los identificadores y los datos habituales de conexión. El GPS original se procesa en el dispositivo. El servidor de la cuenta no recibe datos GPS originales ni imágenes del mapa. Puedes añadir el trazado a una foto. Quienes puedan verla podrían deducir la ubicación a partir del trazado."
+        "Durante la medición, el mapa puede solicitar teselas del área visible. El proveedor recibe los identificadores y los datos habituales de conexión. El GPS original se procesa en el dispositivo. El servidor de la cuenta no recibe datos GPS originales ni imágenes del mapa. Puedes añadir el trazado a una foto. Quienes puedan verla podrían deducir la ubicación a partir del trazado.",
+        "El trazado se ajusta al tamaño de la imagen y no contiene coordenadas GPS, fondo de mapa ni escala geográfica. La foto adjunta puede revelar el lugar."
       ],
       "bullets": []
     },
@@ -131,6 +132,7 @@
     {
       "title": "Cuenta de MotiDoti",
       "paragraphs": [
+        "Al registrarte por correo, usamos tu ID para identificar la cuenta, tu contraseña para autenticarte, tu apodo para mostrarlo en el perfil y tu correo verificado para confirmar el registro y recuperar la cuenta. El tratamiento de estos datos obligatorios se basa en el artículo 15.1.4 de la Ley de Protección de Información Personal de Corea (celebración y ejecución del contrato).",
         "ID · El registro y la recuperación usan tu ID, contraseña, nombre visible y correo verificado. Las contraseñas se procesan como hashes en el servidor. Los códigos caducan; cambiar la contraseña cierra las sesiones en todos los dispositivos.",
         "El servidor devuelve el perfil y las credenciales de sesión. El token de acceso permanece en memoria. Solo se guardan la credencial de renovación cifrada y el perfil en el almacenamiento privado, excluidos de las copias de Android y de registros exportados. No se guardan contraseñas. Las credenciales quedan vinculadas a su servidor.",
         "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",

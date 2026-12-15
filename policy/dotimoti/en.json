@@ -72,7 +72,8 @@
     {
       "title": "7. Maps and terrain elevation",
       "paragraphs": [
-        "The map can request tiles for the displayed area during measurement. The map provider receives tile IDs and standard connection information. Raw GPS data is processed on the device. The account server does not receive raw GPS data or map images. You can add the route outline to a photo. People who can view that photo may infer the location from the outline."
+        "The map can request tiles for the displayed area during measurement. The map provider receives tile IDs and standard connection information. Raw GPS data is processed on the device. The account server does not receive raw GPS data or map images. You can add the route outline to a photo. People who can view that photo may infer the location from the outline.",
+        "The app fits the route outline to the image. The outline contains no GPS coordinates, map background, or geographic scale. The photo itself can reveal where it was taken."
       ],
       "bullets": []
     },
@@ -140,6 +141,7 @@
     {
       "title": "MotiDoti account",
       "paragraphs": [
+        "For email accounts, we use the ID to identify the account, the password to authenticate it, the nickname to display the profile, and the verified email to confirm registration and recover the account. We process these required details to enter into and perform the service agreement under Article 15(1)(4) of Korea's Personal Information Protection Act.",
         "ID · Account registration and recovery use your ID, password, display name and verified email. Passwords are hashed on the server. Verification codes expire; changing your password signs out all devices.",
         "The server returns your account profile and session credentials. The access token stays in memory. Only an encrypted refresh credential and profile are saved in app-private storage excluded from Android backup and exported record backups. Passwords are not saved. Saved credentials are bound to their server.",
         "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",

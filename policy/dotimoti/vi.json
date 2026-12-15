@@ -65,7 +65,8 @@
     {
       "title": "7. Bản đồ và độ cao địa hình",
       "paragraphs": [
-        "Khi đo, bản đồ có thể yêu cầu các ô của khu vực hiển thị. Nhà cung cấp bản đồ nhận mã ô và thông tin kết nối thông thường. Dữ liệu GPS gốc được xử lý trên thiết bị. Máy chủ tài khoản không nhận dữ liệu GPS gốc hoặc ảnh bản đồ. Bạn có thể thêm đường đi vào ảnh. Người được xem ảnh có thể suy ra địa điểm từ đường đi."
+        "Khi đo, bản đồ có thể yêu cầu các ô của khu vực hiển thị. Nhà cung cấp bản đồ nhận mã ô và thông tin kết nối thông thường. Dữ liệu GPS gốc được xử lý trên thiết bị. Máy chủ tài khoản không nhận dữ liệu GPS gốc hoặc ảnh bản đồ. Bạn có thể thêm đường đi vào ảnh. Người được xem ảnh có thể suy ra địa điểm từ đường đi.",
+        "Đường đi được thu phóng theo kích thước ảnh và không chứa tọa độ GPS, nền bản đồ hay tỷ lệ địa lý. Bản thân ảnh đính kèm có thể tiết lộ địa điểm."
       ],
       "bullets": []
     },
@@ -131,6 +132,7 @@
     {
       "title": "Tài khoản MotiDoti",
       "paragraphs": [
+        "Khi đăng ký bằng email, chúng tôi dùng ID để nhận diện tài khoản, mật khẩu để xác thực, biệt danh để hiển thị trên hồ sơ và email đã xác minh để xác nhận đăng ký và khôi phục tài khoản. Căn cứ xử lý thông tin bắt buộc này là khoản 1 mục 4 Điều 15 của Luật Bảo vệ thông tin cá nhân Hàn Quốc (cần thiết để giao kết và thực hiện hợp đồng).",
         "ID · Đăng ký và khôi phục tài khoản sử dụng ID, mật khẩu, tên hiển thị và email đã xác minh. Mật khẩu được băm trên máy chủ. Mã xác minh có hạn dùng; đổi mật khẩu sẽ đăng xuất mọi thiết bị.",
         "Máy chủ trả về hồ sơ và thông tin xác thực phiên. Token truy cập chỉ ở trong bộ nhớ. Chỉ thông tin làm mới đã mã hóa và hồ sơ được lưu trong vùng riêng của ứng dụng, không nằm trong sao lưu Android hay bản sao lưu bản ghi xuất ra. Không lưu mật khẩu. Thông tin xác thực đã lưu được gắn với máy chủ tương ứng.",
         "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
