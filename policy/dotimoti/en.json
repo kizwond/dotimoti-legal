@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "effectiveDate": "2026-11-27",
+  "effectiveDate": "2026-12-15",
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/en/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Delete account",
@@ -80,7 +80,7 @@
       "title": "Private records and external sharing",
       "paragraphs": [
         "Missions and original activity records stay private in your account. Choosing an audience for a post shares only the selected post content.",
-        "When you choose external sharing or export, data is sent to the app or destination you select. GPX may include precise coordinates and times even when the map background is hidden. Check recipients and sharing scope; shared copies cannot be recalled."
+        "When you share a photo with a route outline outside the app, the destination you select receives a copy. The route outline may reveal the location to viewers. Check who can see it before sharing."
       ],
       "bullets": []
     },

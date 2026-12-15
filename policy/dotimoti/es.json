@@ -1,6 +1,6 @@
 {
   "language": "es",
-  "effectiveDate": "2026-11-27",
+  "effectiveDate": "2026-12-15",
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/es/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Eliminar cuenta",
@@ -73,7 +73,7 @@
       "title": "Registros privados y uso compartido externo",
       "paragraphs": [
         "Las misiones y los registros de actividad originales son privados en tu cuenta. Las publicaciones comparten solo el contenido seleccionado con el público elegido.",
-        "Al compartir o exportar, los datos se envían a la aplicación o destino elegido. Un GPX puede incluir coordenadas y horas exactas aunque el fondo del mapa esté oculto. Revisa los destinatarios y el alcance; las copias compartidas no se pueden recuperar."
+        "Al compartir fuera de la app una foto con el trazado de una ruta, el destino que elijas recibe una copia. Quien vea la foto puede deducir la ubicación por el trazado. Revisa quién podrá verla antes de compartirla."
       ],
       "bullets": []
     },

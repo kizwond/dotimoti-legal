@@ -1,6 +1,6 @@
 {
   "language": "ko",
-  "effectiveDate": "2026-11-27",
+  "effectiveDate": "2026-12-15",
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "계정 탈퇴",
@@ -80,7 +80,7 @@
       "title": "개인 기록과 외부 공유",
       "paragraphs": [
         "미션과 수행기록 원본은 계정에 비공개로 보관해요. 게시물은 선택한 내용만 게시물의 공개 범위에 따라 공유해요.",
-        "외부 공유·내보내기를 선택하면 고른 앱이나 저장 위치에 정보가 전달됩니다. GPX에는 지도 배경을 숨겼더라도 정확한 좌표와 시각이 포함될 수 있습니다. 받는 사람과 공개 범위를 확인하세요. 이미 공유한 사본은 회수할 수 없습니다."
+        "경로선을 합성한 사진을 앱 밖으로 공유하면 선택한 곳에 사진 사본이 전달돼요. 사진을 보는 사람이 경로선으로 위치를 추정할 수 있으니 공유 전에 공개 대상을 확인해 주세요."
       ],
       "bullets": []
     },

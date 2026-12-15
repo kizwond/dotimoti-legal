@@ -1,6 +1,6 @@
 {
   "language": "zh-Hant",
-  "effectiveDate": "2026-11-27",
+  "effectiveDate": "2026-12-15",
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/zh-hant/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "刪除帳號",
@@ -73,7 +73,7 @@
       "title": "私人紀錄與對外分享",
       "paragraphs": [
         "任務和活動原始紀錄會在帳號中以私密方式保存。貼文只會依可見範圍分享所選內容。",
-        "選擇對外分享或匯出時，資訊會傳送至您選擇的應用程式或位置。即使隱藏地圖背景，GPX仍可能包含精確座標與時間。請確認接收者及分享範圍；已分享的副本無法收回。"
+        "在 App 外分享疊加路線輪廓的照片時，所選的分享對象會收到照片副本。觀看者可能根據路線輪廓推測位置。分享前請確認誰能看到。"
       ],
       "bullets": []
     },

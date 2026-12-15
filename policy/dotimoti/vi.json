@@ -1,6 +1,6 @@
 {
   "language": "vi",
-  "effectiveDate": "2026-11-27",
+  "effectiveDate": "2026-12-15",
   "publicUrl": "https://opensky.co.kr/motidoti/privacy/vi/",
   "deletionUrl": "https://api-motidoti.opensky.co.kr/account/delete/",
   "deletionLabel": "Xóa tài khoản",
@@ -73,7 +73,7 @@
       "title": "Bản ghi riêng và chia sẻ bên ngoài",
       "paragraphs": [
         "Nhiệm vụ và bản ghi hoạt động gốc được giữ riêng tư trong tài khoản. Bài đăng chỉ chia sẻ nội dung đã chọn theo phạm vi hiển thị của bài.",
-        "Khi chọn chia sẻ hoặc xuất ra ngoài, dữ liệu được gửi đến ứng dụng hay vị trí bạn chọn. GPX có thể chứa tọa độ và thời gian chính xác ngay cả khi ẩn nền bản đồ. Hãy kiểm tra người nhận và phạm vi; không thể thu hồi bản sao đã chia sẻ."
+        "Khi chia sẻ ảnh có đường lộ trình ra ngoài ứng dụng, nơi bạn chọn sẽ nhận một bản sao. Người xem có thể suy ra vị trí từ đường lộ trình. Hãy kiểm tra ai có thể xem ảnh trước khi chia sẻ."
       ],
       "bullets": []
     },
